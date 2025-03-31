@@ -1,2 +1,26 @@
 Flying Fleet billing is done at the moment the operation is completed. This ensures that the transaction checks the roles / memberships of the pilot at the time the operation is done and not later on.
 
+=> Check the [Setup](../Setup) page first.
+
+# Movement linked transactions
+The start and landing taxes are added to the charter or non charter aircraft while the pilot enter the new movements. Editing a movement (for the pilot via the logbook) will remove and re-build the linked transactions.
+
+As possible transactions linked to movements are:
+- Start taxes (usually for sailplanes)
+- Towing fees (only for sailplanes)
+- Landing taxes
+- Charter articles (fuel, charter time)
+- Fuel payback
+- Border control
+
+Flying will search the article database to find which articles and which article prices can be used for each of those possible transaction.
+
+# Instructions
+Instuctions fees will be charged only after the pilot accepted the instruction.
+
+# Editing an entry
+As a rule of thumbs:
+- for charter aircraft, editing the Aircraft Log will re-bill the operation.
+- for non charter aircraft editing the movement (departure or arrival) may re-bill the operation (depends on start or landing taxes)
+
+By simply saving those entries the transactions shall be recreated. Useful in case a pilot missed a membership or if the aircraft was not marked as home base.
