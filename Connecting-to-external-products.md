@@ -4,7 +4,7 @@ Flying Fleet support connecting to different products
 You may connect to your own GITHUB issues to save errors / suggestions reported by your users. To do so:
 - In the System => Settings => "New External API"
 - Choose "Git Hub" as type
-- Provide your own URL and Token
+- Provide your repo (owner/repo-name) as URL and Token
 
 For the token, in your Git Hub account (small round icon top right), "Settings", "Developer Settings", "Personal access token", choose "Tokens (classic)", "Generate new token" (choose classic). Rights "repo" and "admin:repo_hook" must be selected. Set the token without expiration.
 
@@ -21,7 +21,6 @@ You must first request the integration to your instance of Flying Fleet (can be 
 Via Air is supported.
 - In the System => Settings => "New External API"
 - Choose "Via Air" as type
-- Set the URL (https://webdatamap.viaair.it/api)
 - Provide the username and password you have from Via Air
 
 ## CleverReach
