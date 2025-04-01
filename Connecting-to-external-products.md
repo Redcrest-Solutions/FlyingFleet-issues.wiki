@@ -8,6 +8,8 @@ You may connect to your own GITHUB issues to save errors / suggestions reported 
 
 For the token, in your Git Hub account (small round icon top right), "Settings", "Developer Settings", "Personal access token", choose "Tokens (classic)", "Generate new token" (choose classic). Rights "repo" and "admin:repo_hook" must be selected. Set the token without expiration.
 
+If you do not provide a GITHUB connection, and the GITHUB integration is enabled as feature, then the issues will be sent to this repo. Keep in mind the email of the user will be contained within the issue.
+
 ## Capzlog.aero
 Capzlog.aero can be integrated allowing your pilots to automatically send their entries to Capzlog.
 - In the System => Settings => "New External API"
