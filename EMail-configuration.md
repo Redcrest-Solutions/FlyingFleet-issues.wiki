@@ -7,6 +7,6 @@ System => Settings => "New Email"
 
 The first and main email must be set as "Is Primary". Once configured the system will try to send an email via the newly setup configuration.
 
-** Ensure that the server is in the white list of senders specially for the billing, otherwise it risks to be flagged as spammer and all emails are blocked. **
+**Ensure that the server is in the white list of senders specially for the billing, otherwise it risks to be flagged as spammer and all emails are blocked.**
 
 If you don't manage yourself the email account, check out with your IT responsible for this.
