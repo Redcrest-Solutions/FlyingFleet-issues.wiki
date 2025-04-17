@@ -15,6 +15,8 @@ As possible transactions linked to movements are:
 
 Flying will search the article database to find which articles and which article prices can be used for each of those possible transaction.
 
+![image](https://github.com/user-attachments/assets/de59b13e-f02f-4518-968b-50c8b3d236f6)
+
 # Instructions
 Instuctions fees will be charged only after the pilot accepted the instruction.
 
