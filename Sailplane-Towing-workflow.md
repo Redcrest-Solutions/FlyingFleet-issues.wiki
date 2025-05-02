@@ -26,6 +26,8 @@ Once the towing job is finished, the towing pilot verifies the plane counter / t
 - If the glider departure is not used in the specified day, it will be deleted by the system.
 - If the towing pilot cancel the job, the job will re-appear in the list of possible jobs.
 - The glider pilot will not be allowed to edit the departure entry after the towing is performed.
+- If the glider pilot doesn't enter an arrival the same day, the next night the system shall send an automatic reminder.
+- Flying Fleet creates aircrafts log (for a charter aircraft) only when an arrival is created and it can be linked to a departure.
 
 ## Requirements / settings
 - A flight activity type with the logic set to "Towing" must be configured, as this will be used by the towing page.
