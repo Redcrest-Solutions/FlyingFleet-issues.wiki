@@ -11,6 +11,7 @@ A membership must be defined. If it doesn't exists, create one using "Setup" => 
 
 ## Edit the pricing
 In "Finance" => "Landing Pricing", the new article shall appear and must provided for each cell:
+
 <img width="131" height="115" alt="image" src="https://github.com/user-attachments/assets/944f2613-22c1-4893-a74b-517399a2ac83" />
 
 ## Link the article
