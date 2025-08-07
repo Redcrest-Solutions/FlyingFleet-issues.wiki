@@ -41,3 +41,6 @@ In case you use an aircraft:
 <img width="717" height="515" alt="image" src="https://github.com/user-attachments/assets/eae1a673-a2de-4575-b9af-5235c48147fa" />
 
 If this works, then your are all good and you correctly setup your system. You should ideally test this for the different "Flight Types" to ensure you did not miss any link.
+
+## Note
+Make sure your article definition contains all the place holders required / wished. The place holders are in the form of ```{Something}``` where "Something" will be replaced in the bill with the corrisponding text. The list of place holders is descibed in the online help under "Articles".
