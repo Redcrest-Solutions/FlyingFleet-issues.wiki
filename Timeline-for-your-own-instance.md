@@ -6,7 +6,7 @@ In this phase Redcrest Solutions GmbH will setup a private virtual machine, sett
 **Time required: a couple of hours**
 
 ## 2) Setting up the instance for your requirements
-Based on the documentation / requirements provided by the customer, Redcrest set the articles, the price, and the base workflows.
+Based on the documentation / requirements provided by the customer, Redcrest set the articles, the price, and the base workflows. Some technical setup may require additional knowledge from the customer, like setting up the URL for the instance, or the email settings.
 
 **Time required: depends on the requirements, from a couple of hours to a couple of days**
 
