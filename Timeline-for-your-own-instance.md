@@ -1,4 +1,4 @@
-While creating an instance of Flying Fleet for you takes only a couple of hours, the process till your members and visitors can use it require a bit of planning.
+While creating an instance of Flying Fleet for you takes only a couple of hours, the process till your members and visitors can use it require a bit of planning. The timeline presented here as example is for a medium size airport. If your instance is just for your own aircraft, all will go much quickly.
 
 ## 1) Initial setup
 In this phase Redcrest Solutions GmbH will setup a private virtual machine, setting up test domains and more.
