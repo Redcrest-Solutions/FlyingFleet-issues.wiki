@@ -1,7 +1,7 @@
 Flying Fleet billing is done at the moment the operation is completed. This ensures that the transaction checks the roles / memberships of the pilot at the time the operation is done and not later on.
 
 - Check the [Setup](../Setup) page first.
-- [For the billing workflow go to this page](../BillingWorkflow)
+- [For the billing workflow go to this page](BillingWorkflow)
 
 # Movement linked transactions
 The start and landing taxes are added to the charter or non charter aircraft while the pilot enter the new movements. Editing a movement (for the pilot via the logbook) will remove and re-build the linked transactions.
