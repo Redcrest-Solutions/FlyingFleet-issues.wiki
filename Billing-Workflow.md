@@ -1,5 +1,3 @@
-# Billing Workflow
-
 <img width="770" height="461" alt="image" src="https://github.com/user-attachments/assets/abc9d590-a9b3-4f56-9721-5966ff04cc14" />
 
 While Flying Fleet logs user actions, like landing, renting aircrafts and more, the software will create transactions which will be linked to a current bill.
