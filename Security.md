@@ -13,3 +13,5 @@ Member passwords are hashed (salt + peper), and are therefore not available as p
 [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/DotNet_Security_Cheat_Sheet.html) rules are checked during the development and the testing phase.
 
 As Flying Fleet doesn't use commonly known weak frameworks like WordPress or other PHP frameworks, usual PenTesting doesn't deliver usefull information.
+
+If a security issue is reported / detected, it will be considered an high priority event and will be handled as quickly as possible.
