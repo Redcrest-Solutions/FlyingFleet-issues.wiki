@@ -15,3 +15,5 @@ Member passwords are hashed (salt + peper), and are therefore not available as p
 As Flying Fleet doesn't use commonly known weak frameworks like WordPress or other PHP frameworks, usual PenTesting doesn't deliver usefull information.
 
 If a security issue is reported / detected, it will be considered an high priority event and will be handled as quickly as possible.
+
+[.NET Core CVE](https://www.cvedetails.com/product/42998/Microsoft-Asp.net-Core.html?vendor_id=26)
