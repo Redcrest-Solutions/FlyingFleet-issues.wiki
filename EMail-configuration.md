@@ -9,6 +9,6 @@ The first and main email must be set as "Is Primary". Once configured the system
 
 If you don't manage yourself the email account, check out with your IT responsible for this.
 
-Email configuration can be quite complex, Redcrest Solutions GmbH do have a (paid) option to send emails, however in this case emails will be sent with noreply@flying-fleet.com
+Email configuration can be quite complex, Redcrest Solutions GmbH do offer an option to send emails and we strongly suggest to use that, however in this case emails will be sent with noreply@flying-fleet.com
 
 The time required to debug email issues is not counted in the initial setup time, and may be charged additionally as support.
