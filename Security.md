@@ -12,7 +12,7 @@ Member passwords are hashed (salt + peper), and are therefore not available as p
 
 [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/DotNet_Security_Cheat_Sheet.html) rules are checked during the development and the testing phase.
 
-As Flying Fleet doesn't use commonly known weak frameworks like WordPress or other PHP frameworks, usual PenTesting doesn't deliver usefull information. However we run Nessus security scanner, and found no security issues. => [Result of Nessus security scanner](https://github.com/user-attachments/files/22449720/default_scanner.pdf)
+As Flying Fleet doesn't use commonly known weak frameworks like WordPress or other PHP frameworks, usual PenTesting doesn't deliver usefull information. However we run Nessus security scanner, and found no security issues. => [Results of Nessus security scanner](https://github.com/user-attachments/files/22449720/default_scanner.pdf)
 
 If a security issue is reported / detected, it will be considered an high priority event and will be handled as quickly as possible.
 
