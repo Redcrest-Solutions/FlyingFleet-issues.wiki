@@ -17,3 +17,5 @@ As Flying Fleet doesn't use commonly known weak frameworks like WordPress or oth
 If a security issue is reported / detected, it will be considered an high priority event and will be handled as quickly as possible.
 
 [.NET Core CVE](https://www.cvedetails.com/product/42998/Microsoft-Asp.net-Core.html?vendor_id=26)
+
+[Result of Nessus security scanner](https://github.com/user-attachments/files/22449720/default_scanner.pdf)
