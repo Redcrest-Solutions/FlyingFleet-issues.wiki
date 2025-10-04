@@ -22,12 +22,16 @@ ACTIVATE = Declare it is ready to be sent to the customs authority and let the a
 
 The airport agrees with the customs authority on the specific deadline the authority has to be informed about the pending flight. In this example, the authority required to be informed 2 hours in advance of the departure or arrival time of a flight.
 
-Sending the customs notification to the customs authority is an automated process.
+Sending the customs notification to the customs authority can be initiated manually or can be an automated process.
 
 
 ## Sending to the customs authority
 
-Flying Fleet sends the activated customs notification automatically to the customs authority. This happens exactly 20 minutes before the deadline. From this moment the customs notification is “freezed”. Admin sees sent notifications highlighted in green.
+Flying Fleet lets the airport decide whether the the activated customs notification has to be checked manually or not. 
+
+If a manual check and manual approval is required by the airport, Flying Fleet can be set up that way. 
+
+If automatic approval is chosen, Flying Fleet sends the customs notification automatically to the customs authority. This happens exactly 20 minutes before the deadline. From this moment the customs notification is “freezed”. Admin sees sent notifications highlighted in green.
 
 
 ## Freezed status and permitted actions
