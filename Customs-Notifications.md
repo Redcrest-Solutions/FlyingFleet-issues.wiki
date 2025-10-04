@@ -33,6 +33,9 @@ If a manual check and manual approval is required by the airport, Flying Fleet c
 
 If automatic approval is chosen, Flying Fleet sends the customs notification automatically to the customs authority. This happens exactly 20 minutes before the deadline. From this moment the customs notification is “freezed”. Admin sees sent notifications highlighted in green.
 
+How to change between manual and automatic approval:
+**System -> Settings -> API -> View SwissBorderControl -> Workflow -> Admin Review / Auto Send»**
+
 
 ## Freezed status and permitted actions
 
