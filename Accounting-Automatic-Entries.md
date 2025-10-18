@@ -32,7 +32,7 @@
 |-------|-------|--------|
 | Credits | Receiving Account |  Member |
 
-# Bill actions
+# Bill's actions
 
 ## Manual mark as paid
 | What | Debit | Credit |
@@ -46,9 +46,11 @@
 |-------|-------|--------|
 | Article| Article Account |  Member |
 | Rounding | Rounding Account | Main Debtor |
+| Credits| Main Debtor | Member |
 
 ## Replace
 | What | Debit | Credit |
 |-------|-------|--------|
 | Article| Article Account |  Member |
 | Rounding | Rounding Account | Main Debtor |
+| Credits| Main Debtor | Member |
