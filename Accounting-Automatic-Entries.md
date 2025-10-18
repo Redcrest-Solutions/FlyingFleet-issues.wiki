@@ -1,16 +1,11 @@
+Flying Fleet will keep track of internal accounting events, like new bills, finalizing bill, receiving payments and more. All those internal events will be reflected in the accounting journal automatically using the following logic.
+
 # New bill / new entry due to movement
 
-## Direct
 | What | Debit | Credit |
 |-------|-------|--------|
 | Article | Member | Article Account |
 | Rounding | Main Debtor | Rounding Account |
-
-## Using Credits
-| What | Debit | Credit |
-|-------|--------|--------|
-| Article | Main Debtor| Member |
-| Rounding | Rounding | Main Debtor | Rounding Account |
 
 # Import CAM
 
@@ -33,6 +28,11 @@
 | Credits | Receiving Account |  Member |
 
 # Bill's actions
+
+## Finalize
+| What | Debit | Credit |
+|-------|-------|--------|
+| Credits | Member |  Main Debtor |
 
 ## Manual mark as paid
 | What | Debit | Credit |
