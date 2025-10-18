@@ -7,7 +7,27 @@
 | Rounding | Main Debtor | Rounding Account |
 
 ## Using Credits
-| Debit | Credit |
-|-------|--------|
+| What | Debit | Credit |
+|-------|--------|--------|
 | Article | Main Debtor| Member |
 | Rounding | Rounding | Main Debtor | Rounding Account |
+
+# Import CAM
+
+## Adding credits
+| What | Debit | Credit |
+|-------|-------|--------|
+| Credits| Receiving Account |  Member |
+
+## Paying bill
+| What | Debit | Credit |
+|-------|-------|--------|
+| Article| Receiving Account |  Member |
+| VAT | Receiving Account | Article VAT Account |
+| Rounding | Rounding Account | Main Debtor |
+
+# Add Credits Manually
+
+| What | Debit | Credit |
+|-------|-------|--------|
+| Credits | Receiving Account |  Member |
