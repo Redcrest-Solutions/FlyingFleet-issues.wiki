@@ -31,3 +31,24 @@
 | What | Debit | Credit |
 |-------|-------|--------|
 | Credits | Receiving Account |  Member |
+
+# Bill actions
+
+## Manual mark as paid
+| What | Debit | Credit |
+|-------|-------|--------|
+| Article| Receiving Account |  Member |
+| VAT | Receiving Account | Article VAT Account |
+| Rounding | Rounding Account | Main Debtor |
+
+## Cancel
+| What | Debit | Credit |
+|-------|-------|--------|
+| Article| Article Account |  Member |
+| Rounding | Rounding Account | Main Debtor |
+
+## Replace
+| What | Debit | Credit |
+|-------|-------|--------|
+| Article| Article Account |  Member |
+| Rounding | Rounding Account | Main Debtor |
