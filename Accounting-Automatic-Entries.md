@@ -1,5 +1,7 @@
 Flying Fleet will keep track of internal accounting events, like new bills, finalizing bill, receiving payments and more. All those internal events will be reflected in the accounting journal automatically using the following logic.
 
+Debit / credit are meant to be an account, which could be either taken from the account plan or a debitor/creditor account which will not appear in the balance sheet.
+
 # New bill / new entry due to movement
 
 | What | Debit | Credit |
