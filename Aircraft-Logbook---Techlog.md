@@ -25,8 +25,8 @@ Flying Fleet provides an electronic recording system for movements and technical
 
 # Certification
 
-The aviation authorities of Switzerland and Austria do not certify eLogbooks. The authorities' requirement is that the electronic record complies with the specifications of [[AMC M.A.305(e)](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?page=9#_DxCrossRefBm957202862)](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?page=9#_DxCrossRefBm957202862).
+The aviation authorities of Switzerland and Austria do not certify eLogbooks. The authorities' requirement is that the electronic record complies with the specifications of [AMC M.A.305(e)](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?page=9#_DxCrossRefBm957202862).
 
 The electronic logbook for aircraft available in Flying Fleet fully complies with these requirements. It replaces the physical paper logbook without requiring a certification process.
 
-A certification is, however, available for the use of Flying Fleet's eLogbook by the respective Maintenance organisation. This is usually laid down in the Combined Airworthiness Exposition (CAE). We are happy to assist with the preparations and, upon request, accompany the individual certification process."
+A certification is, however, available for the use of Flying Fleet's eLogbook by the respective Maintenance organisation. This is usually laid down in the Combined Airworthiness Exposition (CAE). We are happy to assist with the preparations and, upon request, accompany the individual certification process.
