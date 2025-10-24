@@ -33,4 +33,4 @@ A certification is, however, available for the use of Flying Fleet's Aircraft Lo
 
 Redcrest Solutions GmbH provides its customers a confirmation that the aircraft log meets these requirements. 
 
-Additionally, a Techlog Backup Form is available to customers, which can be carried on the aircraft in paper form and represents an equivalent to the electronic aircraft log for as long as there is no access to the Aircraft Log (no online connection or similar)."
+Additionally, a Techlog Backup Form is available to customers, which can be carried on the aircraft in paper form and represents an equivalent to the electronic aircraft log for as long as there is no access to the Aircraft Log (no online connection or similar).
