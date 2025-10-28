@@ -8,7 +8,7 @@ On the software level, .NET Core is used with Entity Framework Core, which conta
 
 Communication from the browser to the server always goes over SSL, and is therefore encrypted.
 
-Member passwords are hashed (salt + peper), and are therefore not available as plain text in the DB.
+Member passwords are hashed (salt + pepper), and are therefore not available as plain text in the DB.
 
 [OWASP](https://cheatsheetseries.owasp.org/cheatsheets/DotNet_Security_Cheat_Sheet.html) rules are checked during the development and the testing phase.
 
