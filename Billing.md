@@ -14,15 +14,15 @@ As possible transactions linked to movements are:
 - Fuel payback
 - Border control
 
-Flying will search the article database to find which articles and which article prices can be used for each of those possible transaction.
+Flying Fleet will search the article database to find which articles and which article prices can be used for each of those possible transaction.
 
 ![image](https://github.com/user-attachments/assets/de59b13e-f02f-4518-968b-50c8b3d236f6)
 
 # Instructions
-Instuctions fees will be charged only after the pilot accepted the instruction.
+Instruction fees will be charged only after the pilot accepted the instruction.
 
 # Editing an entry
-As a rule of thumbs:
+As a rule of thumb:
 - for charter aircraft, editing the Aircraft Log will re-bill the operation.
 - for non charter aircraft editing the movement (departure or arrival) may re-bill the operation (depends on start or landing taxes)
 
