@@ -8,5 +8,5 @@ During the finalization, member credits will be used and placed in the bills. If
 
 By sending the bills, the QR code page is added and they are automatically marked as "Open".
 
-Open bills can either manually be marked as paid or using the CAM import page.
+Open bills can either manually be marked as paid or using the CAMT import page.
 
