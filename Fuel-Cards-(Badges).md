@@ -10,7 +10,7 @@ When creating a new Fuel Card, the following applies:
 * Member: The respective member should be assigned here.
 * Aircraft: The corresponding Call Sign should be selected here. This field can be left blank for a collective batch, for example, for a group of aircraft.
 
-### Slider Meanings
+## Slider Meanings
 * "Enabled": Indicates whether the badge/card is active or not.
 * "Grouped": If active, transactions made with this badge are not billed individually. Instead, a collective invoice (batch billing) is generated at the end of a billing period.
 * "Generate Transaction": Determines whether the use of the badge should create an invoice (transaction).
