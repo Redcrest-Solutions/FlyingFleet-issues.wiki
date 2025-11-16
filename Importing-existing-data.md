@@ -6,9 +6,9 @@ The import shall first be performed on the test system, and after careful review
 - Use the template [default_member_template.xlsx](https://github.com/user-attachments/files/23565799/default_member_template.xlsx)
 - If an Id is provided in the first column, it must be at least start from 8, smaller numbers will not be accepted.
 - If an Id is provided the Id will be kept to identify a member.
-- Any number of addigtional columns can be provided, however the format of the column name must be "\<Id Additional Field> - \<Name>"
+- Any number of additional columns can be provided, however the format of the column name must be "\<Id Additional Field> - \<Name>"
 - Birthday date must be either yyyy-mm-dd or dd/mm/yyyy
-- Roles, MemberOf, Aircraft Categories fields must be semi-column separated with the appropriate Id
+- Roles, MemberOf, Aircraft Categories fields must be semi-colon separated with the appropriate Id
 
 ## Aircraft Movements
 - Must follow EXACTLY the FOCA movement table format
