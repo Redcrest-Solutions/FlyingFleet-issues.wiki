@@ -18,10 +18,12 @@ The import shall first be performed on the test system, and after careful review
 
 ## Aircraft Logs
 - Use the template [default_aircraft_log_template.xlsx](https://github.com/user-attachments/files/23565860/default_aircraft_log_template.xlsx)
-- The appropriate Ids for the aircrafts, members, flight activity type and instructors must be used
+- The appropriate Ids for the aircraft, members, [flight activity type] (https://github.com/Redcrest-Solutions/FlyingFleet-issues/wiki/Flight-Activity-Types) and instructors must be used
 - Time counters are in format "HHHHH:MM"
 - Only the departure time is provided, the arrival time is calculated based on the time counter
 - Times are effective flight time as it's an aircraft log not a pilot log
+
+- For
 
 ## Additional setup areas
 In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the appropriate import button.
