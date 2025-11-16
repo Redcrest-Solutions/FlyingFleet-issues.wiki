@@ -15,3 +15,8 @@ During the setup / migration part of the project, old data stored on previous sy
 - Press the "Plain import" button
 
 ## Aircraft Logs
+- Use the template [default_aircraft_log_template.xlsx](https://github.com/user-attachments/files/23565860/default_aircraft_log_template.xlsx)
+- The appropriate Ids for the aircrafts, members, flight activity type and instructors must be used
+- Time counters are in format "HHHHH:MM"
+- Only the departure time is provided, the arrival time is calculated based on the time counter
+- Times are effective flight time as it's an aircraft log not a pilot log
