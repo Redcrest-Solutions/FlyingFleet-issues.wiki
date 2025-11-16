@@ -8,3 +8,10 @@ During the setup / migration part of the project, old data stored on previous sy
 - Birthday date must be either yyyy-mm-dd or dd/mm/yyyy
 - Roles, MemberOf, Aircraft Categories fields must be semi-column separated with the appropriate Id
 
+## Aircraft Movements
+- Must follow EXACTLY the FOCA movement table format
+- The first row must contain ALL the fields as in the example table found in "Admin" => "Movements" => "Import movements"
+- Copy the zone from your spreedsheet and paste it in the field
+- Press the "Plain import" button
+
+## Aircraft Logs
