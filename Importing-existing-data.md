@@ -23,7 +23,5 @@ The import shall first be performed on the test system, and after careful review
 - Only the departure time is provided, the arrival time is calculated based on the time counter
 - Times are effective flight time as it's an aircraft log not a pilot log
 
-- For
-
 ## Additional setup areas
 In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the appropriate import button.
