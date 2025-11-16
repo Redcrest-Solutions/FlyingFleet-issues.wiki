@@ -11,7 +11,7 @@ During the setup / migration part of the project, old data stored on previous sy
 ## Aircraft Movements
 - Must follow EXACTLY the FOCA movement table format
 - The first row must contain ALL the fields as in the example table found in "Admin" => "Movements" => "Import movements"
-- Copy the zone from your spreedsheet and paste it in the field
+- Copy the zone from your spreadsheet and paste it in the field
 - Press the "Plain import" button
 
 ## Aircraft Logs
@@ -20,3 +20,6 @@ During the setup / migration part of the project, old data stored on previous sy
 - Time counters are in format "HHHHH:MM"
 - Only the departure time is provided, the arrival time is calculated based on the time counter
 - Times are effective flight time as it's an aircraft log not a pilot log
+
+## Additional setup areas
+In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the appropriate import button.
