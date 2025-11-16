@@ -1,4 +1,4 @@
-During the setup / migration part of the project, old data stored on previous systems may exist. Redcrest Solutions offers some default format as "standard format" for the import. The data must be currated by the customer, prior to the import. Any additional work may be charged per hour of effective additional work.
+During the setup / migration part of the project, old data stored on previous systems may exist. Redcrest Solutions offers some default format as "standard format" for the import. The data must be curated by the customer, prior to the import. Any additional work may be charged per hour of effective additional work.
 
 The import shall first be performed on the test system, and after careful review will be run on the productive system. Afterward, it may be difficult to remove / change the data. As previously stated any additional work may be charged per hour of effective work.
 
@@ -18,7 +18,7 @@ The import shall first be performed on the test system, and after careful review
 
 ## Aircraft Logs
 - Use the template [default_aircraft_log_template.xlsx](https://github.com/user-attachments/files/23565860/default_aircraft_log_template.xlsx)
-- The appropriate Ids for the aircraft, members, [flight activity type] (https://github.com/Redcrest-Solutions/FlyingFleet-issues/wiki/Flight-Activity-Types) and instructors must be used
+- The appropriate Ids for the aircraft, members, [flight activity type](https://github.com/Redcrest-Solutions/FlyingFleet-issues/wiki/Flight-Activity-Types) and instructors must be used
 - Time counters are in format "HHHHH:MM"
 - Only the departure time is provided, the arrival time is calculated based on the time counter
 - Times are effective flight time as it's an aircraft log not a pilot log
