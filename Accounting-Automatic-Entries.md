@@ -18,14 +18,14 @@ When a movement entry is modified, the internal accounting entries are removed a
 ## To be implemented
 If the transited flag is set, then a set of "cancel" entries must be created instead of deleting before re-creating the modified entries.
 
-# New bill / new entry due to fuel (to be implemented)
+# New bill / new entry due to fuel
 
 | What | Debit | Credit |
 |-------|-------|--------|
 | Article | Member | Article Account |
 | Rounding | Main Debtor | Rounding Account |
 
-# New bill / new entry due to instruction (to be implemented)
+# New bill / new entry due to instruction
 
 | What | Debit | Credit |
 |-------|-------|--------|
@@ -41,6 +41,8 @@ If the transited flag is set, then a set of "cancel" entries must be created ins
 |-------|-------|--------|
 | Article | Member | Article Account |
 | Rounding | Main Debtor | Rounding Account |
+
+(Rounding to be implemented)
 
 # New bill / new entry due to manually adding transaction (to be implemented)
 
@@ -103,7 +105,7 @@ If the transited flag is set, then a set of "cancel" entries must be created ins
 | Rounding | Rounding Account | Main Debtor |
 | Credits| Main Debtor | Member |
 
-## Reminders (to be implemented)
+## Reminders
 Reminders are like replace:
 - Create a set of correction entries to cancel previous entries.
 - Create a new set of entries.
