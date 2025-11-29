@@ -13,6 +13,7 @@ As possible transactions linked to movements are:
 - Charter articles (fuel, charter time)
 - Fuel payback
 - Border control
+- ATC Flight plan
 
 Flying Fleet will search the article database to find which articles and which article prices can be used for each of those possible transaction.
 
@@ -20,6 +21,9 @@ Flying Fleet will search the article database to find which articles and which a
 
 # Instructions
 Instruction fees will be charged only after the pilot accepted the instruction.
+
+# Vouchers
+
 
 # Editing an entry
 As a rule of thumb:
