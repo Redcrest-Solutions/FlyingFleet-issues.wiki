@@ -13,3 +13,8 @@ The first and main email must be set as "Is Primary". Once configured the system
 If you don't manage yourself the email account, check out with your IT responsible for this.
 
 The time required to debug email issues is not counted in the initial setup time, and may be charged additionally as support.
+
+## Tools to check your email quality:
+- https://www.mail-tester.com/
+- https://www.mailgenius.com/
+- https://unspam.email/
