@@ -9,7 +9,7 @@ You can manage this credit as you see fit. To apply it to another open invoice, 
 3. Click the [...] menu and select Mark as paid.
 4. In the dialog box, enter the Transaction Number of the duplicate payment.
 
-> Note: You must extract this number from the bank file. It is typically located just before the "NOTPROVIDED" (or similar) tag. If you are unfamiliar with reading bank files, please seek assistance.
+> **Note:** You must extract the transactionnumber from the bank file. Located usually within one of the following tag: UETR, EndToEndId, AcctSvcrRef or InstrId. If you are unfamiliar with reading bank files, please seek assistance.
 
 5. Assign the Creditor (e.g., Bank Account) to the Debtor (Customer).
 6. Click Save to apply the payment to the selected invoice.
