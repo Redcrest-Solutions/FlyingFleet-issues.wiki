@@ -54,6 +54,7 @@ Flying Fleet marks bills as paid if the member has enough credits, in that case 
 
 # Cancel credits
 | What | Debit | Credit |
+|-------|-------|--------|
 | Credits | Main Debtor / Member | Receiving Account |
 
 # Cancel Bill
