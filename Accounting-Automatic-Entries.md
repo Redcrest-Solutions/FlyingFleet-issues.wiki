@@ -26,7 +26,6 @@ Flying Fleet marks bills as paid if the member has enough credits, in that case 
 - Mollie payment => Guest paid
 - Voucher payment
 
-
 # Opening New bill / new entry due to movement
 
 | What | Debit | Credit |
