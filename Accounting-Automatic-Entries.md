@@ -1,61 +1,39 @@
-Flying Fleet will keep track of internal accounting events, like new bills, finalizing bill, receiving payments and more. All those internal events will be reflected in the accounting journal automatically using the following logic.
+Flying Fleet will keep track of internal accounting events, like open bills and marking bills as paid (or while importing the payment files). All those internal events will be reflected in the accounting journal automatically using the following logic.
 
 Debit / credit are meant to be an account, which could be either taken from the account plan or a debitor/creditor account which will not appear in the balance sheet.
 
-## To be implemented
-- An additional flag (transmitted) to mark an entry as passed to external system.
-- When the accounting system is enabled the exports towards the different accounting system must use the accounting journal.
-- When the tramitted flag is set, then the entries are read-only.
+If your instance is directly linked to an external accounting software, Flying Fleet will directly transfer the data to the configured accounting software.
 
-# New bill / new entry due to movement
+The same data can also be exported from the billing API page (System => Billing API).
 
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article | Member | Article Account |
-| Rounding | Main Debtor | Rounding Account |
+Flying Fleet marks bills as paid if the member has enough credits, in that case two operations are executed, first the opening of the bill, and then the payment of the bill.
 
-When a movement entry is modified, the internal accounting entries are removed and re-creacted.
-## To be implemented
-If the transited flag is set, then a set of "cancel" entries must be created instead of deleting before re-creating the modified entries.
+## Operations triggering bills operations
+- Billing => Mark as paid
+- Billing => Cancel Bill
+- Billing => Manual Replace
+- Billing => Send Finalized
+- Billing => Finalize Reminders (Mark as cancelled)
+- Billing => Set as open
+- Direct Sales => Guest paid
+- Guest Payment => Guest paid
+- Guest Payment => Send bill
+- Import Payment => Mark as paid
+- Import Payment => Add member credit
+- Member => Add member credit
+- Member => Delete credit
+- Member => Remove (partial) credit
+- Mollie payment => Guest paid
+- Voucher payment
 
-# New bill / new entry due to fuel
 
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article | Member | Article Account |
-| Rounding | Main Debtor | Rounding Account |
-
-# New bill / new entry due to instruction
-
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article | Member | Article Account |
-| Rounding | Main Debtor | Rounding Account |
-
-When a movement entry is modified, the internal accounting entries are removed and re-creacted.
-If the transited flag is set, then a set of "cancel" entries must be created instead of deleting before re-creating the modified entries.
-
-# New bill / new entry due to voucher
+# Opening New bill / new entry due to movement
 
 | What | Debit | Credit |
 |-------|-------|--------|
-| Article | Member | Article Account |
-| Rounding | Main Debtor | Rounding Account |
+| Article | Main Debtor / Member | Article Account |
 
-(Rounding to be implemented)
-
-# New bill / new entry due to manually adding transaction (to be implemented)
-
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article | Member | Article Account |
-| Rounding | Main Debtor | Rounding Account |
-
-# Modifying bill transaction (to be implemented)
-- A set of correction entries must be created to cancel the previous entries.
-- A new set of entries must be created.
-
-# Import CAM
+# Import CAMT / Marking as paid
 
 ## Adding credits
 | What | Debit | Credit |
@@ -65,47 +43,25 @@ If the transited flag is set, then a set of "cancel" entries must be created ins
 ## Paying bill
 | What | Debit | Credit |
 |-------|-------|--------|
-| Article| Receiving Account |  Member |
+| Article| Receiving Account |  Main Debtor / Member |
 | VAT | Receiving Account | Article VAT Account |
-| Rounding | Rounding Account | Main Debtor |
+| Rounding | Receiving Account | Rounding Account |
 
 # Add Credits Manually
 
 | What | Debit | Credit |
 |-------|-------|--------|
-| Credits | Receiving Account |  Member |
+| Credits | Receiving Account |  Main Debtor / Member |
 
-# Cancel credits (to be implemented)
-???
+# Cancel credits
+| Credits | Main Debtor / Member | Receiving Account |
 
-# Bill's actions
-## Finalize
+# Cancel Bill
 | What | Debit | Credit |
 |-------|-------|--------|
-| Credits | Member |  Main Debtor |
+| Article| Article Account | Main Debtor /  Member |
 
-## Manual mark as paid
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article| Receiving Account |  Member |
-| VAT | Receiving Account | Article VAT Account |
-| Rounding | Rounding Account | Main Debtor |
+# Replace Bill
+Replacing a bill will simply cancel the bill and create a draft, therefore only the cancel bill accounting operations are executed as the new bill operations will be performaned when the new bill is marked as open.
 
-## Cancel
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article| Article Account |  Member |
-| Rounding | Rounding Account | Main Debtor |
-| Credits| Main Debtor | Member |
-
-## Replace
-| What | Debit | Credit |
-|-------|-------|--------|
-| Article| Article Account |  Member |
-| Rounding | Rounding Account | Main Debtor |
-| Credits| Main Debtor | Member |
-
-## Reminders
-Reminders are like replace:
-- Create a set of correction entries to cancel previous entries.
-- Create a new set of entries.
+Reminders' operations are executed like a bill replacement.
