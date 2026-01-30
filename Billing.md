@@ -33,3 +33,5 @@ As a rule of thumb:
 - for non charter aircraft editing the movement (departure or arrival) may re-bill the operation (depends on start or landing taxes)
 
 By simply saving those entries the transactions shall be recreated. Useful in case a pilot missed a membership or if the aircraft was not marked as home base.
+
+The update of the bill happens **ONLY** if the bill is in Draft or Current state. Otherwise, for accounting reasons, the bill will not be touched. In case a bill must be corrected after it has been finalized, then the bill must be manually updated **AND** the the corresponding entries edited (like movement, aircraft log and so on).
