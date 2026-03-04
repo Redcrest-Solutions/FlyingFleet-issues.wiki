@@ -20,6 +20,9 @@ For multiple scenario, like PPR or aircraft reservations, users must be able to 
 ## Distributed backup
 Backups are copied on different data-center in the catastrophic event of a data-center disaster.
 
+## Architecture
+Redcrest Solutions GmbH is responsible to rent a VPS per customer in an EU data-center. OS and software installation will be performed for the customer. Only access to the application and the backups is available to the customer, no access to the server directly.
+
 # On Premise
 Data privacy and reduced Internet dependencies may push to choose this solution, however Redcrest GmbH cannot maintain a server infrastructure for its customers, therefore a local partner must be found which will be responsible of the hardware maintenance.
 
@@ -32,4 +35,16 @@ Either completly impossible or will require a more complex setup such that exter
 ## Risks
 In case of an hardware failure, the time to find an hardware replacement and the setup time may mean days of down time (depending on the local support).
 
+## Architecture
+The software is installed by Redcrest Solutions GmbH on a Linux X86 server or PC. It must be possible to have a remote access (SSH) to the server. Daily the server will check for new software updates and will automatically insall the updates. Data is all local and a backup can be setup to copied to a remote location. Hardware and OS related issues are under the customer responsability.
+
+## Advantages
+Not relying on a possibly unstable Internet connection, and depending on the hardware choosen, higher performances.
+
+## Drawbacks
+Higher risks of infrastructure issues.
+
 # Hybrid solution
+Mixing both previous solutions, an hybrid solution can be proposed, where the primary access is done via the cloud solution and a local hot standby server may be used in case of Internet blackout.
+
+## Architecture
