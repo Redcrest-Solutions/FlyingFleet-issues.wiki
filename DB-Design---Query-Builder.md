@@ -24,3 +24,6 @@ The first drop down allows you to group and apply grouping functions to the colu
 
 ## Conditions
 You may restrict the data you extract by applying conditions, to do so expand the "Conditions" block and select as many fields as you want and apply operations.
+
+## SQL and Results
+While working with the query builder, the SQL is constantly updating, and the query is run on the server showing the results. If for some reason the query is incorrect, an error will be displayed. Only the first 500 rows will be displayed (for performance reasons).
