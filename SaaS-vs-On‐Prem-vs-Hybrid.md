@@ -1,0 +1,35 @@
+# Lexicon
+| Word | Definition |
+|-----|-----|
+| SaaS | **S**oftware **a**s **a** **S**ervice: A sofware runnung in the cloud where all the access are done via Internet. |
+| On-Prem | A software or a solution running on your own infrastructure. |
+| Hybrid | A mix of 2 or more solultions. |
+| CAPEX | **Cap**ital **Ex**penditure:  (CapEx) represents funds a business spends to acquire, upgrade, or maintain physical assets like property, buildings, technology, or equipment to enhance long-term capacity. Unlike operational expenses (OpEx), CapEx is capitalized on the balance sheet, with costs spread over the asset's useful life. |
+| OPEX | **Op**erating **Ex**penditure: (OpEx) represents costs to run a service. |
+
+# Default solution: SaaS
+While it's since a couple of year the prefered way for big companies to offer services like that, mainly for commercial reasons, in our case offering Flying Fleet as a SaaS model offer multiple advantages:
+
+## Easy to update and keep up to date the system
+Using a central management system, Redcrest GmbH can deploy as frequently as needed updates and maintain the servers up to date. Base infrastructure is rented at a EU company and hardware infrastructure is kept in the EU zone. This ensure that in case of hardware failure the IT provider is responsible to keep the system running, and Redcrest GmbH is only responsible to maintain the OS and Software up to date.
+With about code 1000 commit per year, maintaining a cloud infrastructure is actually more affordable and easy to supervise.
+
+## Online access for external users
+For multiple scenario, like PPR or aircraft reservations, users must be able to access the system from Internet. Having the servers already on a public cloud solution allows fast and reliable access.
+
+## Distributed backup
+Backups are copied on different data-center in the catastrophic event of a data-center disaster.
+
+# On Premise
+Data privacy and reduced Internet dependencies may push to choose this solution, however Redcrest GmbH cannot maintain a server infrastructure for its customers, therefore a local partner must be found which will be responsible of the hardware maintenance.
+
+## Costs
+Cost reductions are minimal if any in the long run, while an higher investition cost is required at the start as well as a renewal plan (about every 4 years) must be planned. On call costs for the local hardware provider may need to be in budget as well.
+
+## Online access for external users
+Either completly impossible or will require a more complex setup such that external Internet access is possible via a firewall or equivalent.
+
+## Risks
+In case of an hardware failure, the time to find an hardware replacement and the setup time may mean days of down time (depending on the local support).
+
+# Hybrid solution
