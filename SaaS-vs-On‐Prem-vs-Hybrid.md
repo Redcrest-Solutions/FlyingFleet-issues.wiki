@@ -48,3 +48,10 @@ Higher risks of infrastructure issues.
 Mixing both previous solutions, an hybrid solution can be proposed, where the primary access is done via the cloud solution and a local hot standby server may be used in case of Internet blackout.
 
 ## Architecture
+A VPS as well as a server / PC are setup. The DB will be mirrored (in real time) having the master installed on the VPS and using the local computer as slave. In case of Internet downtime, a script can be run to switch the hot standby as active system. Later on a backup of the hot standby can be imported on the VPS. The data replication is based on the MariaDB database replication.
+
+## Costs
+Due to the requirements of both previous solution, this is actually the most cost intensive solution while offering nearly the advantages of both worlds.
+
+## Risks
+Allowing data replication over Internet may introduce a small security risk (which can be mitigated using VPN connections or other solutions). Data changed on the cloud instance while the local computer is used as master instance will be lost when the switch back is done.
