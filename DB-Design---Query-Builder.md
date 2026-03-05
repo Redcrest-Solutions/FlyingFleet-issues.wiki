@@ -20,10 +20,13 @@ In the middle of the builder you will find the active table (From: ...) and the 
 ## Column selection
 By default Flying Fleet will select all the columns available (using the keyword * in the SQL statement), but you may choose which column to read and apply grouping or transformation on the selected column. To do so, expand the "Fields" block, and start selecting the columns you want to add. 
 
-The first drop down allows you to group and apply grouping functions to the column, while the second drop down allows to transform the data.
+The first drop down allows you to group and apply grouping functions to the column, while the second drop down allows to transform the data and the last one allows to sort the column. Currently the order of the sort is defined by the order of the columns appearing in the list.
 
 ## Conditions
 You may restrict the data you extract by applying conditions, to do so expand the "Conditions" block and select as many fields as you want and apply operations.
+
+## Premade queries
+At the bottom of the query builder, we prepared a selection of pre-made queries you may find useful at least as training material. You will see that some of those queries correlate multiple tables to get the data, as well as all of them use the grouping feature.
 
 ## SQL and Results
 While working with the query builder, the SQL is constantly updating, and the query is run on the server showing the results. If for some reason the query is incorrect, an error will be displayed. Only the first 500 rows will be displayed (for performance reasons).
