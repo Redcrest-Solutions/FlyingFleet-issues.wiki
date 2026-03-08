@@ -45,3 +45,28 @@ and AircraftId <> 1488 and AircraftId <> 3318 and AircraftId <> 72 and AircraftI
 AND FlightActivityTypeId in (1,7,11)
 group by Aircrafts.CallSign order by qt desc;
 ```
+
+```sql
+SELECT Aircrafts.CallSign, COUNT(*) "NbDiffs", SUM(Transactions.Quantity) "Billded", SUM(AircraftLogs.EndCounter-AircraftLogs.StartCounter) "AircraftLogTotal"
+-- SELECT Aircrafts.CallSign, Bills.Id ,Transactions.* , (AircraftLogs.EndCounter-AircraftLogs.StartCounter) "AircraftLogTotal"
+-- SELECT AircraftLogs.*
+    From Transactions
+    left join AircraftLogs on AircraftLogs.Id = Transactions.AircraftLogId
+    left join Aircrafts on Aircrafts.id = AircraftLogs.AircraftId
+--    left join ArticlePrices on Transactions.ArticlePriceId = ArticlePrices.Id
+    inner join Bills on Transactions.BillId = Bills.Id
+where
+    AircraftLogs.AircraftId <> 1488 and AircraftLogs.AircraftId <> 3318
+    and AircraftLogs.AircraftId <> 72 and AircraftLogs.AircraftId <> 73
+    and Transactions.Quantity <> (AircraftLogs.EndCounter-AircraftLogs.StartCounter)
+    and AircraftLogs.AircraftId <> 1488 and AircraftLogs.AircraftId <> 3318 and AircraftLogs.AircraftId <> 72 and AircraftLogs.AircraftId <> 73
+    and FlightActivityTypeId in (1,7,11)
+    and DepartureTime >= '2025-03-01' and DepartureTime < '2026-01-01'
+    and Bills.Status in (1,2)
+-- and AircraftLogs.Id = 22762
+and Transactions.ArticleId IN (11,12)
+-- and ArticlePrices.ArticleId IN (11,12)
+order by AircraftLogs.id desc
+
+-- group by Aircrafts.CallSign
+```
