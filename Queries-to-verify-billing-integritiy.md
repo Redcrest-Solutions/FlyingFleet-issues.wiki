@@ -59,7 +59,6 @@ where
     AircraftLogs.AircraftId <> 1488 and AircraftLogs.AircraftId <> 3318
     and AircraftLogs.AircraftId <> 72 and AircraftLogs.AircraftId <> 73
     and Transactions.Quantity <> (AircraftLogs.EndCounter-AircraftLogs.StartCounter)
-    and AircraftLogs.AircraftId <> 1488 and AircraftLogs.AircraftId <> 3318 and AircraftLogs.AircraftId <> 72 and AircraftLogs.AircraftId <> 73
     and FlightActivityTypeId in (1,7,11)
     and DepartureTime >= '2025-03-01' and DepartureTime < '2026-01-01'
     and Bills.Status in (1,2)
