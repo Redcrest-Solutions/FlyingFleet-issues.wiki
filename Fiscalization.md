@@ -11,3 +11,10 @@ graph TD;
   g-->|No| h(Closing Cash Register)
   g-->|Yes| b
 ```
+
+## Open Cash Register
+## Enter Start Cash
+## Sale
+## Cancelling
+## Change Cash Inventory
+## Closing Cash Register
