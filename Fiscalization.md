@@ -14,9 +14,10 @@ graph TD;
 
 ## Open Cash Register
 ## Enter Start Cash
+SIGN DE => transaction ?? Example
+
 ## Sale
 SIGN DE
-Q: Client is a cash register?
 
 ```cs
 // Create
@@ -104,6 +105,7 @@ SIGN DE
             });
 ```
 ## Change Cash Inventory
+SIGN DE => transaction ?? Example
 
 ## Closing Cash Register
 DSFINVK DE
