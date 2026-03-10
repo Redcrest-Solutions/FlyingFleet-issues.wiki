@@ -76,6 +76,34 @@ request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Metho
 ```
 ## Cancelling
 SIGN DE
+
+```cs
+            request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Method.Put);
+            request.AddJsonBody(new
+            {
+                state = "CANCELLED",
+                client_id = "00000000-0000-0000-0000-000000000000",
+                schema = new
+                {
+                    standard_v1 = new
+                    {
+                        receipt = new
+                        {
+                            receipt_type = "CANCELLATION",
+                            amounts_per_vat_rate = new[]
+                            {
+                                new { vat_rate = "NORMAL", amount = "14.875" }
+                            },
+                            amounts_per_payment_type = new[]
+                            {
+                                new { payment_type = "CASH", amount = "14.875" }
+                            }
+                        }
+                    }
+                }
+            });
+```
 ## Change Cash Inventory
+
 ## Closing Cash Register
 DSFINVK DE
