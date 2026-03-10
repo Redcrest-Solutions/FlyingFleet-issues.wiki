@@ -107,3 +107,17 @@ SIGN DE
 
 ## Closing Cash Register
 DSFINVK DE
+```cs
+            request = new RestRequest(CashRegisterJournalUrl + "/cash_point_closings/" + closing_id, Method.Put);
+            request.AddJsonBody(new
+            {
+                head = new
+                {
+                    first_transaction_export_id = first_transaction_id,
+                    last_transaction_export_id = last_transaction_id,
+                    export_creation_date = 1577833200
+                },
+                client_id = "00000000-0000-0000-0000-000000000000",
+                cash_point_closing_export_id = 2147483647
+            });
+```
