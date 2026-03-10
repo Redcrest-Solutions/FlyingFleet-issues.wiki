@@ -27,7 +27,7 @@ request.AddJsonBody(new { admin_pin = adminPin });
 request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Method.Put);
 request.AddJsonBody(new { state = "ACTIVE", client_id = "00000000-0000-0000-0000-000000000000" });
 
-// Finish
+// Finish Order
 request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Method.Put);
             request.AddJsonBody(new
             {
@@ -42,6 +42,32 @@ request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Metho
                             line_items = new[] {
                                 new { quantity = "1", text = "Beer", price_per_unit = "6.00" },
                                 new { quantity = "1", text = "Coke", price_per_unit = "2.00" }
+                            }
+                        }
+                    }
+                }
+            });
+
+// Finish payment
+            request = new RestRequest(MiddleWareUrl + "/tss/" + tss + "/tx/" + txGuid, Method.Put);
+            request.AddJsonBody(new
+            {
+                state = "FINISHED",
+                client_id = "00000000-0000-0000-0000-000000000000",
+                schema = new
+                {
+                    standard_v1 = new
+                    {
+                        receipt = new
+                        {
+                            receipt_type = "RECEIPT",
+                            amounts_per_vat_rate = new[]
+                            {
+                                new { vat_rate = "NORMAL", amount = "14.875" }
+                            },
+                            amounts_per_payment_type = new[]
+                            {
+                                new { payment_type = "CASH", amount = "14.875" }
                             }
                         }
                     }
