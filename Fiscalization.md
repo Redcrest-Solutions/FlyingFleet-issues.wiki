@@ -13,6 +13,8 @@ graph TD;
 ```
 
 ## Open Cash Register
+Just start creating transactions in a TSS
+
 ## Enter Start Cash
 SIGN DE => transaction ?? Example
 
