@@ -1,3 +1,5 @@
+https://www.bzst.de/DE/Unternehmen/Aussenpruefungen/DigitaleSchnittstelleFinV/digitaleschnittstellefinv_node.html
+
 ```mermaid
 graph TD;
   a(Open Cash Register)-->b(Enter Start Cash)
