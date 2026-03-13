@@ -1,6 +1,6 @@
-https://www.bzst.de/DE/Unternehmen/Aussenpruefungen/DigitaleSchnittstelleFinV/digitaleschnittstellefinv_node.html
-https://developer.fiskaly.com/api/dsfinvk/v1
-https://developer.fiskaly.com/api/kassensichv/v2
+* https://www.bzst.de/DE/Unternehmen/Aussenpruefungen/DigitaleSchnittstelleFinV/digitaleschnittstellefinv_node.html
+* https://developer.fiskaly.com/api/dsfinvk/v1
+* https://developer.fiskaly.com/api/kassensichv/v2
 
 ```mermaid
 graph TD;
