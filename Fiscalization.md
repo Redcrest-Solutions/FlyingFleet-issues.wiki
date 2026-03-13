@@ -11,7 +11,6 @@ graph TD;
   g-->|No| h(Closing Cash Register)
   g-->|Yes| b
 ```
-
 ## Open Cash Register
 Just start creating transactions in a TSS
 
@@ -108,6 +107,9 @@ SIGN DE
 ```
 ## Change Cash Inventory
 SIGN DE => transaction ?? Example
+
+<img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/c1e474d5-9fdc-46c9-a7f4-b5ad8eff502c" />
+
 
 ## Closing Cash Register
 DSFINVK DE
