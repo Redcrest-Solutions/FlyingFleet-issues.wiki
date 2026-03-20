@@ -11,3 +11,5 @@ This page is not meant to check the quality of the entries, only the latest entr
 4) Check if ended reservations have been marked as returned
 5) Check if not home based aircraft arrived more than 8 hours ago and did not departed
 6) Check if home base aircraft arrived but is missing a departure / circuit entry before that
+
+The page auto-refreshes every 30 sec, allowing to be used as status panel for a continous overview.
