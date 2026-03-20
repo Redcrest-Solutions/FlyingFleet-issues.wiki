@@ -1,5 +1,5 @@
 ## Description
-Base overview allows to quickly see what is the latest status of an airport, seeing which external aircraft landed but never departed or home base aircraft which never came back. Allows also quick check of the reservation status (like not returned aircraft) for those airports which have the charter module.$
+Base overview allows to quickly see what is the latest status of an airport, seeing which external aircraft landed but never departed or home base aircraft which never came back. Allows also quick check of the reservation status (like not returned aircraft) for those airports which have the charter module.
 
 ## What it is not
 This page is not meant to check the quality of the entries, only the latest entries. To check the quality of the moment or aircraft log entries, use the corresponding quality check functions.
