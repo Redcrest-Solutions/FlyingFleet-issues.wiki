@@ -5,7 +5,7 @@ In many cases, the landing prices are not just one for all, but could have diffe
 A membership must be defined. If it doesn't exists, create one using "Setup" => "Membership Types" => "Create New Membership Type".
 
 ## Duplicate the article
-"Setup" => "Articles", and choose the article you want to overwite then use the "Duplicate" button to create a new copy of the article. Change the description, set the "Must be member of" field to the wished membership and set the "Superseed" to the previous article:
+"Setup" => "Articles", and choose the article you want to overwrite then use the "Duplicate" button to create a new copy of the article. Change the description, set the "Must be member of" field to the wished membership and set the "Superseed" to the previous article:
 
 <img width="836" height="367" alt="image" src="https://github.com/user-attachments/assets/43f20d02-5331-4b6d-8ccb-81af164cf9a1" />
 
