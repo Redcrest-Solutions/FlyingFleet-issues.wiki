@@ -19,3 +19,5 @@ In "Setup" => "Flight Activity Type", the article must be linked to each flight 
 
 ## Test
 Using the "Finance" => "Simulate Movement" test that the article is used for member having this membership and not used for the others.
+
+<!-- {"keywords": ["accounting","landing","how-to"], "category": "finances" } -->

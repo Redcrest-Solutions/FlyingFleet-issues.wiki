@@ -31,13 +31,13 @@ Flying Fleet lets the airport decide whether the the activated customs notificat
 
 If a manual check and manual approval is required by the airport, Flying Fleet can be set up that way. 
 
-If automatic approval is chosen, Flying Fleet sends the customs notification automatically to the customs authority. This happens exactly 20 minutes before the deadline. From this moment the customs notification is “freezed”. Admin sees sent notifications highlighted in green.
+If automatic approval is chosen, Flying Fleet sends the customs notification automatically to the customs authority. This happens exactly 20 minutes before the deadline. From this moment the customs notification is “frozen”. Admin sees sent notifications highlighted in green.
 
 How to change between manual and automatic approval:
 **System -> Settings -> API -> View SwissBorderControl -> Workflow -> Admin Review / Auto Send»**
 
 
-## Freezed status and permitted actions
+## Frozen status and permitted actions
 
 The pilot is not permitted to edit any data in the customs notification.
 
@@ -50,5 +50,7 @@ From the moment of freezing, any changes or amendments have to be done only in p
 SAVE = Notification will be sent to the authority including amended “comments”.
  
 
-To delete a freezed notification use
+To delete a frozen notification use
 CANCEL NOTIFICATION
+
+<!-- {"keywords": ["customs"], "category": "customs" } -->

@@ -7,4 +7,4 @@ User help is available in the product help pages. Be aware that usually users te
 ## Important information
 - Always check your configuration with the ["Simulate"](Simulate-transactions) pages
 
-<!-- {keywords: ['home','documentation'], category: 'main' } -->
+<!-- {"keywords": ["home","documentation","start"], "category": "main" } -->

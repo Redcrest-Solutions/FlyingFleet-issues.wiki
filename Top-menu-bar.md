@@ -7,3 +7,4 @@ Due to devices constraints, we decided to not offer this feature to mobile devic
 To use it, simply move the mouse over the different top menu, and the menu shall expand:
 
 ![image](https://github.com/user-attachments/assets/6f2e07f7-959d-49d3-b054-cbf2d209c774)
+<!-- {"keywords": ["menu","bar","top"], "category": "user interface" } -->

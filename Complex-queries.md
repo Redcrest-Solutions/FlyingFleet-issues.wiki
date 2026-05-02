@@ -12,3 +12,5 @@ Queries, filters and sorting are all passed via the URL, which means you can eit
 
 In case the query is invalid, the system will then use it as a simple text to search in most of the fields, however no error message will be displayed.
 In case a field shall be added to the list of fields to search for a feature request can be made and we shall prioritise the work. The development time/effort for it is usually very small.
+
+<!-- {"keywords": ["query","grid","list"], "category": "user interface" } -->

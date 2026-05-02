@@ -9,3 +9,5 @@ All lists with filters will offer context menu on the cells (right click on a ce
 - "Filter out" shows all the entries which don't have the same content as the current cell
 - Context menu on the aircraft in lists allows you to jump on the aircraft itself.
 - Context menu on members allows to view the member details or call him/her.
+
+<!-- {"keywords": ["context","mouse","right"], "category": "user interface" } -->

@@ -17,3 +17,4 @@ The following issues could prevent a login:
 - The member doesn't have the "User" right .
 => Give the member a role with the "User" right or edit the roles to include the right.
 
+<!-- {"keywords": ["roles","role","right","rights"], "category": "access" } -->

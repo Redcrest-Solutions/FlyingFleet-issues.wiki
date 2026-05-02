@@ -131,3 +131,5 @@ DSFINVK DE
                 cash_point_closing_export_id = 2147483647
             });
 ```
+
+<!-- {"keywords": ["accounting","fiscalization"], "category": "finances" } -->

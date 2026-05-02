@@ -7,3 +7,4 @@ Simulate Grid tries to find the right member / aircraft for all the possible com
 Simulate Movement calculates, using the same code, all the transactions linked to a given flight.
 
 Using those two pages help debug and check if the configuration is correct or not.
+* <!-- {"keywords": ["test","simulate","landing","price"], "category": "finances" } -->

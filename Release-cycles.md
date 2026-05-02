@@ -10,3 +10,4 @@ At Redcrest Solutions GmBH we choose to have a continuous update process instead
 - Every day it may be a bit different, and could make people feel a bit unsecure.
 
 All the updates (even those not yet deployed) are visible in your "System" / "Commits" page. Allow some time for the first load.
+<!-- {"keywords": ["commits","development"], "category": "development" } -->

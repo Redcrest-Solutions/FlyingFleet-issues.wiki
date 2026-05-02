@@ -11,3 +11,5 @@ One or more "Aircraft Rent Pricing" is required to handle the renting. You may d
 
 ## Customs
 A "Departure Over Border" and a "Arrival Over Border" article will be used in case a movement over border is done. If one or both are not defined, simply there will be no costs linked to that.
+
+<!-- {"keywords": ["article","articles"], "category": "finances" } -->

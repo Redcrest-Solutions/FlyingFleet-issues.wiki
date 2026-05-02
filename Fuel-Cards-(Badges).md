@@ -17,3 +17,5 @@ When creating a new Fuel Card, the following applies:
 
 ## Final Step
 Once the new card has been created, go to back to Overview and select the newly created card. A Fuel Article is already assigned to the card and can be altered.
+
+<!-- {"keywords": ["fuel","integration","card"], "category": "finances" } -->

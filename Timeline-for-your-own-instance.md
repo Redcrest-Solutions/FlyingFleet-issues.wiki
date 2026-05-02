@@ -28,16 +28,17 @@ Once the super admins know how to handle the wished workflows, super admins shal
 **Time required: depends of the staff availability, ideally a couple of days or weeks.**
 
 ## 6) Member / visitors information
-Before the deployement, information about the new software shall be conducted. In the communication the access to the software must be explained. Multiple options are available at this point:
+Before the deployment, information about the new software shall be conducted. In the communication the access to the software must be explained. Multiple options are available at this point:
 1) Members must register themselves and staffs members will then accept them and give the appropriate roles / memberships.
 2) Imported members must recover their password via the password reset link.
 3) Imported members get a private email containing their initial password.
 4) Imported members all get the same password and they shall change it as soon as possible.
-In the communication email / newsletter shall also contain when the new system will be production, but ideally offer at least a couple of weeks of testing, acclimatisation to the members. Ideally on the airport infrastructures like hangars doors, C buro, or briefing rooms, a poster informing the change shall be placed. Contact Redcrest for an example of such poster.
+In the communication email / newsletter shall also contain when the new system will be production, but ideally offer at least a couple of weeks of testing, acclimatization to the members. Ideally on the airport infrastructures like hangars doors, C office, or briefing rooms, a poster informing the change shall be placed. Contact Redcrest for an example of such poster.
 
-**Time required: ideally should be 1-2 months before, and repeate the communication 1 week before the change.**
+**Time required: ideally should be 1-2 months before, and repeat the communication 1 week before the change.**
 
 ## 7) Release to production
-Depending on the airport, and the time of year, the first few days before and after the deployement can be more stressing / intesive for all. Redcrest will of course be availble by phone to help as quickly as possible, however it is good practice to have skilled (super admins) available on site during the first days.
+Depending on the airport, and the time of year, the first few days before and after the deployment can be more stressing / intensive for all. Redcrest will of course be available by phone to help as quickly as possible, however it is good practice to have skilled (super admins) available on site during the first days.
 
 **Time required: most likely a couple of days before, and up to 1 week after the release.**
+* <!-- {"keywords": ["timeline","time","roadmap"], "category": "setup" } -->

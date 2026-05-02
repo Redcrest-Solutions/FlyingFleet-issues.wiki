@@ -14,4 +14,4 @@ Giving access via a page will give only access to that particular page, without 
 - If a person doesn't have at least once the right "User", then this person will not be able to login.
 - The "Guest" right should not be given to anyone beside the default guest user used by the system for external movements and more.
 - The "Super Administrator" right offers a full access to all functionalities of the software and basically every rights. This right should not be given to too many people.
-
+<!-- {"keywords": ["roles","role","right","rights"], "category": "access" } -->

@@ -38,3 +38,5 @@ To get the OAuth rest API credentials: In your CleverReach account, click the "<
 - In the System => Settings => "New External API"
 - Choose "Mollie" as type
 - Provide the Mollie token as password.
+
+<!-- {"keywords": ["integration"], "category": "technical" } -->

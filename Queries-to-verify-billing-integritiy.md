@@ -69,3 +69,4 @@ order by AircraftLogs.id desc
 
 -- group by Aircrafts.CallSign
 ```
+<!-- {"keywords": ["query"], "category": "special queries" } -->

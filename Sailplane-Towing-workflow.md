@@ -35,3 +35,5 @@ Once the towing job is finished, the towing pilot verifies the plane counter / t
 - Towing aircrafts must have the flag "Can Tow" and must have a counter timer set (even if it's some self defined value like 100:00)
 - Towing pilots must have the right "Towing Pilot" in order to see the "Tow" page
 - Tow entries cannot be edited via the usual pilot "Logbook", but can be edited via the "Edit Towing" if the aircraft has the flag "Tow Can Be Edited"
+
+<!-- {"keywords": ["sailplane","sailplanes"], "category": "workflows" } -->

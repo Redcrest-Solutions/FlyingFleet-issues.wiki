@@ -37,3 +37,4 @@ The price & VAT may depend on the kind of flight activity like schooling. Theref
 
 ## Instruction Types
 Depending on the kind of instruction a different pricing may be applied. To be able to handle this, the Instruction Types page allows to define an article for a given instruction type.
+* <!-- {"keywords": ["base","data","initial"], "category": "setup" } -->

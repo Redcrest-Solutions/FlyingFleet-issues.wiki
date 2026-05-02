@@ -16,3 +16,5 @@ Add the host to your setup (File => Site Manager => New Site)
 On the left side you have your local machine and on the right side you will find the server.
 
 Remember that we use protections against hackers, in case too many failed login attempts are made, your IP will be blocked.
+
+<!-- {"keywords": ["direct","access"], "category": "technical" } -->

@@ -15,3 +15,4 @@
 * PPR - What information do you require from the pilots? What fields should the form have?
 * Drones - There will be a separate PPR form for this. Which fields are desired?
 * Payment Gateway: Setup your account with our provider.
+* <!-- {"keywords": ["initial","data","import"], "category": "setup" } -->

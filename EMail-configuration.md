@@ -18,3 +18,5 @@ The time required to debug email issues is not counted in the initial setup time
 - https://www.mail-tester.com/
 - https://www.mailgenius.com/
 - https://unspam.email/
+
+<!-- {"keywords": ["email","configuration"], "category": "technical" } -->

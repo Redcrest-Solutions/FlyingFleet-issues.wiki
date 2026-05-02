@@ -10,3 +10,5 @@ The web pages are designed in the so called "responsive design", which means the
 
 ## Power user tricks
 While clicking with the middle mouse (click the mouse wheel) on a link or a button, a new tab or window is opened leaving the actual page where it is. This allows to quickly browser entries without loosing the current page or filters.
+
+<!-- {"keywords": ["browser","supported"], "category": "technical" } -->

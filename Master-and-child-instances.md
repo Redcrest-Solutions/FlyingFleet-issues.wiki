@@ -13,3 +13,5 @@ An update on the master instance will however updated only once per day (during 
 The password of a member will be checked against the master instance during the login, however changing the password from a child instance pushes the password to the master.
 
 By design, Flying Fleet doesn't pass other data that the base profile data. PPR, Customs or others cannot be handled from a child instance.
+
+<!-- {"keywords": ["master","child","instance","instances"], "category": "technical" } -->

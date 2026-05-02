@@ -8,3 +8,4 @@ The notification pool can be stopped and resumed at any point of time. Usually t
 
 Sent notifications are kept 4 months before being automatically cleaned up.
 
+<!-- {"keywords": ["email","notification","notifications"], "category": "technical" } -->

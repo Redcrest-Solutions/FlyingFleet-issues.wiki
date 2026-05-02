@@ -24,3 +24,5 @@ Since you have now manually assigned the payment, you must delete the automatic 
 1. Locate and delete the entry about the member credits in the Accounting Journal.
 
 Result: The process is complete.
+
+<!-- {"keywords": ["accounting","billing"], "category": "finances" } -->

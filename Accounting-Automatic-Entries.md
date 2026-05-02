@@ -1,6 +1,6 @@
 Flying Fleet will keep track of internal accounting events, like open bills and marking bills as paid (or while importing the payment files). All those internal events will be reflected in the accounting journal automatically using the following logic.
 
-Debit / credit are meant to be an account, which could be either taken from the account plan or a debitor/creditor account which will not appear in the balance sheet.
+Debit / credit are meant to be an account, which could be either taken from the account plan or a debtor/creditor account which will not appear in the balance sheet.
 
 If your instance is directly linked to an external accounting software, Flying Fleet will directly transfer the data to the configured accounting software.
 
@@ -66,3 +66,5 @@ Flying Fleet marks bills as paid if the member has enough credits, in that case 
 Replacing a bill will simply cancel the bill and create a draft, therefore only the cancel bill accounting operations are executed as the new bill operations will be performaned when the new bill is marked as open.
 
 Reminders' operations are executed like a bill replacement.
+
+<!-- {"keywords": ["accounting","billing"], "category": "finances" } -->

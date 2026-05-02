@@ -15,3 +15,5 @@ Edit the article you want to have with a new price.
 Set the new price and save.
 
 If you switch to the base price, you will see that the article price changes back to the base price, or any other price validity price you choose.
+
+<!-- {"keywords": ["price","changing"], "category": "finances" } -->

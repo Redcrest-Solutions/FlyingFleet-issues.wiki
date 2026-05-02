@@ -1,9 +1,9 @@
 # Lexicon
 | Word | Definition |
 |-----|-----|
-| SaaS | **S**oftware **a**s **a** **S**ervice: A sofware runnung in the cloud where all the access are done via Internet. |
+| SaaS | **S**oftware **a**s **a** **S**ervice: A software running in the cloud where all the access are done via Internet. |
 | On-Prem | A software or a solution running on your own infrastructure. |
-| Hybrid | A mix of 2 or more solultions. |
+| Hybrid | A mix of 2 or more solutions. |
 | CAPEX | **Cap**ital **Ex**penditure:  (CapEx) represents funds a business spends to acquire, upgrade, or maintain physical assets like property, buildings, technology, or equipment to enhance long-term capacity. Unlike operational expenses (OpEx), CapEx is capitalized on the balance sheet, with costs spread over the asset's useful life. |
 | OPEX | **Op**erating **Ex**penditure: (OpEx) represents costs to run a service. |
 
@@ -27,19 +27,19 @@ Redcrest Solutions GmbH is responsible to rent a VPS per customer in an EU data-
 Data privacy and reduced Internet dependencies may push to choose this solution, however Redcrest GmbH cannot maintain a server infrastructure for its customers, therefore a local partner must be found which will be responsible of the hardware maintenance.
 
 ## Costs
-Cost reductions are minimal if any in the long run, while an higher investition cost is required at the start as well as a renewal plan (about every 4 years) must be planned. On call costs for the local hardware provider may need to be in budget as well.
+Cost reductions are minimal if any in the long run, while an higher initial cost is required at the start as well as a renewal plan (about every 4 years) must be planned. On call costs for the local hardware provider may need to be in budget as well.
 
 ## Online access for external users
-Either completly impossible or will require a more complex setup such that external Internet access is possible via a firewall or equivalent.
+Either completely impossible or will require a more complex setup such that external Internet access is possible via a firewall or equivalent.
 
 ## Risks
 In case of an hardware failure, the time to find an hardware replacement and the setup time may mean days of down time (depending on the local support).
 
 ## Architecture
-The software is installed by Redcrest Solutions GmbH on a Linux X86 server or PC. It must be possible to have a remote access (SSH) to the server. Daily the server will check for new software updates and will automatically insall the updates. Data is all local and a backup can be setup to copied to a remote location. Hardware and OS related issues are under the customer responsability.
+The software is installed by Redcrest Solutions GmbH on a Linux X86 server or PC. It must be possible to have a remote access (SSH) to the server. Daily the server will check for new software updates and will automatically install the updates. Data is all local and a backup can be setup to copied to a remote location. Hardware and OS related issues are under the customer responsibility.
 
 ## Advantages
-Not relying on a possibly unstable Internet connection, and depending on the hardware choosen, higher performances.
+Not relying on a possibly unstable Internet connection, and depending on the hardware chosen, higher performances.
 
 ## Drawbacks
 Higher risks of infrastructure issues.
@@ -55,3 +55,5 @@ Due to the requirements of both previous solution, this is actually the most cos
 
 ## Risks
 Allowing data replication over Internet may introduce a small security risk (which can be mitigated using VPN connections or other solutions). Data changed on the cloud instance while the local computer is used as master instance will be lost when the switch back is done.
+
+<!-- {"keywords": ["hybrid","local","on-premise","on-prem","cloud"], "category": "technical" } -->

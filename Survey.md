@@ -5,3 +5,4 @@ Flying Fleet currently doesn't offer tools to have a survey or questionnaire as 
 Full docs are available here: https://support.google.com/a/users/answer/9303071?hl=en
 
 Create your form and then publish is from within Google Form. To publish simply click on top right part of the page "Publish" and copy the generated link. Copy the URL and paste it in the mailing tool of Flying Fleet, such that your users will be able to answer your survey.
+* <!-- {"keywords": ["survey","poll"], "category": "workflows" } -->

@@ -18,3 +18,4 @@ Once everything is set, the workflow is the following:
 3. The towing pilot adjust the time and press stop
 
 At that point, the billing of the towing is done and the sailplane departure is adjusted to the start of the towing.
+<!-- {"keywords": ["sailplane","sailplanes","towing","tow"], "category": "workflows" } -->

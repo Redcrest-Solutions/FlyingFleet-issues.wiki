@@ -5,3 +5,5 @@ By default we host the VMs in Germany with a minimum of 4 virtual CPU, 8Gb Ram a
 This setup is more than enough for an Airport with 2000-3000 Members and up to 60'0000 Movements per years.
 
 If more performance is required, additional storage, memory or CPU can be purchased.
+
+<!-- {"keywords": ["instance","vm","vms"], "category": "technical" } -->

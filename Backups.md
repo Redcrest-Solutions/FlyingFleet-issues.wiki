@@ -5,3 +5,5 @@ If wished by the customers, an additional copy of the backups can be secured on 
 **Backups can be accessed directly the customers if they have the feature enabled.**
 
 Database backups are a GZIP file of the complete SQL dump of the database. The specific database version is displayed in the System => Diagnostic page.
+
+<!-- {"keywords": ["backup","backups"], "category": "technical" } -->

@@ -30,3 +30,5 @@ At the bottom of the query builder, we prepared a selection of pre-made queries 
 
 ## SQL and Results
 While working with the query builder, the SQL is constantly updating, and the query is run on the server showing the results. If for some reason the query is incorrect, an error will be displayed. Only the first 500 rows will be displayed (for performance reasons).
+
+<!-- {"keywords": ["query","database","advanced"], "category": "technical" } -->

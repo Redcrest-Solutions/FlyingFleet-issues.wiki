@@ -17,3 +17,5 @@ If a user doesn't receive an email, yet the system has a copy of the email in th
 
 ## Diagnostic
 The diagnostic page ("System" => "Diagnostic") allows to have a real-time view of the status of the system. Showing the memory / CPU usage in a graph on top. The last errors triggered by the system, slow pages, system information and finally a tool to debug emails.
+
+<!-- {"keywords": ["debug","debugging"], "category": "debugging" } -->

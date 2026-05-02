@@ -5,7 +5,9 @@ While a club or superior instance will have its own VPS (Virtual Private Server)
 Bugs reports will always be free of charge, however any other kind of support cannot be included in the fees paid for the instance. If you require additional support, either ask the community or request a support ticket (we will inform you about the price before charging you anything).
 
 # Configuration
-To ensure smooth operations and a quick startup, we made the light instance setup as streamlined as possible via our initial wizard page as well as reduce the number of setup / admin panels. However if you somehow broke your instance, the hosting page allow you to restore a daily backup or re-initialize the instance completly.
+To ensure smooth operations and a quick startup, we made the light instance setup as streamlined as possible via our initial wizard page as well as reduce the number of setup / admin panels. However if you somehow broke your instance, the hosting page allow you to restore a daily backup or re-initialize the instance completely.
 
-# Limitiations
-Only one aircraft is allowed per light instance as well as only one instance per person. However you may have as many members within the instance as you want, you will not be charged more. To ensure smooth operations betwee different countries, bank operations and payment slips are also not included in the light instance.
+# Limitations
+Only one aircraft is allowed per light instance as well as only one instance per person. However you may have as many members within the instance as you want, you will not be charged more. To ensure smooth operations between different countries, bank operations and payment slips are also not included in the light instance.
+
+<!-- {"keywords": ["light","instance"], "category": "versions" } -->

@@ -25,3 +25,5 @@ The import shall first be performed on the test system, and after careful review
 
 ## Additional setup areas
 In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the appropriate import button.
+
+<!-- {"keywords": ["import","excel"], "category": "setup" } -->
