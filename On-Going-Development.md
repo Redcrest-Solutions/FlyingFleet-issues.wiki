@@ -4,14 +4,14 @@ kanban
     [Documentation]
     [Bug fixing]
   Refining
-    [Light System]
-  In Progress
     [Flight Strip]
-    [German Fiscalization]@{priority: 'Very High'}
     [Voucher System]
+  In Progress
+    [Website Redesign]
   To Do
     [Pilot Logbook]
-    [Website Redesign]
+    [Stripe Integration]
+    [AFDN Link]
   Investigating
     [CAMO Workflows]
 ```
