@@ -17,7 +17,7 @@ As the VAT % depends on the type of operation, multiple VAT Types must be regist
 The top level configuration for the pricing. A catalog is not company dependent, but may allow to enable or disable a set of articles.
 
 ## Articles
-To be able to charge customers for services or materials an Article must be defined. An article has a default price, account plan and VAT Type. However those may be overrided in a few cases.
+To be able to charge customers for services or materials an Article must be defined. An article has a default price, account plan and VAT Type. However those may be override in a few cases.
 
 ## Pricing
 The system has mainly 2 different types of prices handling. Automatic price handling due to constraints like aircraft noise categories, or fixed prices set at the article level.
