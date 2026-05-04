@@ -12,7 +12,9 @@ kanban
     [Pilot Logbook]
     [Stripe Integration]
     [AFDN Link]
+    [Improved Dynamics Integration]
   Investigating
+    [DATEV Integration]
     [CAMO Workflows]
 ```
 
