@@ -11,6 +11,9 @@ A small description of the goal of the selected table is shown while hovering ov
 
 The small "picker" icon on the top left of each table allows to pick that table as starting point for the query builder.
 
+# Wizard
+Our specially crafted wizard allows to type in requests / questions in plain English, and our code shall try to create the query based on it. This will never be perfect, but is the simplest way to execute complex queries over the database without any technical knowledge at all. Multiple examples are provided to show the capabilities of the wizard. If a query fails, a button appears to submit the query for review allowing us to improve the wizard over time. The tool DOES NOT use any AI, and doesn't transmit data outside of your browser and the VPS hosting your instance. Therefore do not worry about privacy or sovereignty of your data.
+
 # Query Builder
 The query builder allows to either directly type (in SQL) the query you want to perform (only SELECT queries are allowed), or build the query by using the builder found under it.
 
@@ -29,6 +32,6 @@ You may restrict the data you extract by applying conditions, to do so expand th
 At the bottom of the query builder, we prepared a selection of pre-made queries you may find useful at least as training material. You will see that some of those queries correlate multiple tables to get the data, as well as all of them use the grouping feature.
 
 ## SQL and Results
-While working with the query builder, the SQL is constantly updating, and the query is run on the server showing the results. If for some reason the query is incorrect, an error will be displayed. Only the first 500 rows will be displayed (for performance reasons).
+While working with the query builder, the SQL is constantly updating, and the query is run on the server showing the results. If for some reason the query is incorrect, an error will be displayed. Only the first 500 rows will be displayed (for performance reasons). The query builder will also try to transform the SQL statement in the visual representation, however due to the complexity of the SQL language, and due to all the possible ways to create queries, we cannot fully support all queries, therefore if a SQL statement cannot be converted to the visual representation, the background of the SQL editor will be shaded yellow.
 
 <!-- {"keywords": ["query","database","advanced"], "category": "technical" } -->
