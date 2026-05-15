@@ -14,6 +14,8 @@ The small "picker" icon on the top left of each table allows to pick that table 
 # Wizard
 Our specially crafted wizard allows to type in requests / questions in plain English, and our code shall try to create the query based on it. This will never be perfect, but is the simplest way to execute complex queries over the database without any technical knowledge at all. Multiple examples are provided to show the capabilities of the wizard. If a query fails, a button appears to submit the query for review allowing us to improve the wizard over time. The tool DOES NOT use any AI, and doesn't transmit data outside of your browser and the VPS hosting your instance. Therefore do not worry about privacy or sovereignty of your data.
 
+The wizard may produce queries which are not compatible with the query builder, and it shall try to always produce some query, even if the text is not complete. The tools checks for specific keywords and table / column names. While we do accept in some cases aliases, typos in the table name or column name will not be handled correctly. Therefore if the answer is not what you would expect, then use the "report" button on top of the preview data, and your wizard question will be transfered to us for review. Please do not abuse this button.
+
 # Query Builder
 The query builder allows to either directly type (in SQL) the query you want to perform (only SELECT queries are allowed), or build the query by using the builder found under it.
 
