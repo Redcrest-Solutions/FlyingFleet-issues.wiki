@@ -1,8 +1,8 @@
 Flying Fleet offers full (read only) access to all the tables containing both the setup and the data of the instance. While we are currently well over 100 tables, we designed tools to help you visualize and query data as you may want even without having high technical skills. You may experiment without being scared of breaking anything. Due to security / privacy reasons, only super-admins have access to this feature.
 
-The entry point is the "DB Design" page found in the "System" menu.
+The entry point is the "Data Explorer" found in the "Administrator" menu.
 
-The tool is split in two tabs (due to the massive size).
+The tool is split in two top tabs (due to the massive size).
 
 # Tables diagram
 The first tab of the page allows to simply browse all the tables contained by your instance. You may mouse over a table and see the links between the tables, as well as click on the table header to expand / contract it and then see the fields contained within a table.
