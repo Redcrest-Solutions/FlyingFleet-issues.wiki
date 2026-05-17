@@ -22,6 +22,8 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Landing fees grid
 - Aircraft renting fees grid
 - Recurring and mass charging (like yearly memberships)
+- Fuel billing
+- CAMT File importing
 
 ## Content & Information Management
 - Document Management: A centralized system for managing technical documents, instructions, and manuals (DocumentsController, InstructionsController).
