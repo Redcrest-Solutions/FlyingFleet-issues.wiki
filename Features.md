@@ -37,8 +37,9 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - System Monitoring: Tools for diagnostic checks, action history logging, and monitoring scheduled tasks.
 - Data Management: Automated backup controllers and integration with various data storage formats (Excel, XML, etc.).
 - Complete action log history
+- Complete API access to the data (read & write with RBACK)
 
-## Userinterface
+## User Interface
 - Multi-language
 - Administrator handled localization
 - Dark / Light themes
