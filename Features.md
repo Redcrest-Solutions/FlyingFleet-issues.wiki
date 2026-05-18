@@ -12,6 +12,7 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Flight Plans handling
 - PPR and other self defined forms
 - Customs integration
+- Electronic flight
 
 ## Financial & Billing Services
 - The software solution has extensive features for handling complex financial transactions and billing.
@@ -24,6 +25,7 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Recurring and mass charging (like yearly memberships)
 - Fuel billing
 - CAMT File importing
+- Voucher system
 
 ## Content & Information Management
 - Document Management: A centralized system for managing technical documents, instructions, and manuals (DocumentsController, InstructionsController).
@@ -43,3 +45,5 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Fully customizable theme
 - Responsive design (allowing user forms to be used on any device from mobile to desktops)
 - Any modern browser support (Safari, Firefox, Chromium based browsers fully supported)
+- Self defined members custom fields
+- Lists with complex query, filter, sorting and exports
