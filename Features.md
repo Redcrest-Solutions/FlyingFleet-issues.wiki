@@ -48,3 +48,5 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Any modern browser support (Safari, Firefox, Chromium based browsers fully supported)
 - Self defined members custom fields
 - Lists with complex query, filter, sorting and exports
+
+<!-- {"keywords": ["feature","features","module","modules"], "category": "main" } -->
