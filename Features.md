@@ -31,6 +31,8 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Document Management: A centralized system for managing technical documents, instructions, and manuals (DocumentsController, InstructionsController).
 - Information Portal: Features for managing news, and events, serving as a knowledge base for pilots.
 - Instructional Content: Managing different types of instructional materials and AFM.
+- Survey / Poll system.
+- Mailing system.
 
 ## System Administration & Security
 - User & Access Control: Robust authentication and authorization system, including role-based access control (RBAC) and support for Google Authenticator (2FA).
@@ -38,6 +40,7 @@ Flying Fleet is a .Net Core-based web application designed to manage complex ope
 - Data Management: Automated backup controllers and integration with various data storage formats (Excel, XML, etc.).
 - Complete action log history
 - Complete API access to the data (read & write with RBACK)
+- Pre-configured email sender or customer handled one (be careful with SPAM handling).
 
 ## User Interface
 - Multi-language
