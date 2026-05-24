@@ -1,6 +1,6 @@
-# Why doesn't Flying Fleet use GPS or FLARM trackers for flight logging?
+## Why doesn't Flying Fleet use GPS or FLARM trackers for flight logging?
 
-While GPS and FLARM trackers are excellent for navigation and situational awareness, they are inherently inaccurate when it comes to official flight time logging and maintaining legal flight logs.
+While GPS and FLARM trackers are excellent for navigation and situational awareness, they are inherently inaccurate when it comes to official flight time logging and maintaining legal flight logs. We investigated in a lot of different solutions, like an integration with navigation software track and using FLARM data. However so far we did not archive a usable result and for this reason we cannot offer such automated workflow. 
 
 ## The three main reasons why we do not use them for automated data capture are:
 
@@ -12,3 +12,5 @@ While GPS and FLARM trackers are excellent for navigation and situational awaren
 
 ### Time Lags and Signal Dropouts
 * Smartphones and consumer-grade trackers operate on power-saving cycles and suffer from signal shielding inside aluminum or carbon cockpits. This regularly causes time discrepancies of up to a minute or more during takeoffs and landings.
+
+To ensure legally compliant, audit-proof, and accurate data for airfields and pilots, Flying Fleet does not rely on automated GPS or FLARM tracking times. This guarantees that our data perfectly matches the actual aircraft log.
