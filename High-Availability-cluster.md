@@ -1,6 +1,6 @@
 The standard Flying Fleet solution runs on a virtualized environment hosted in Europe and owned by an European company. In case of the extremely unlikely event that the VPS dies for some reason, re-installing it will be pretty quick however due to the standard data backup we may loose up to one day of data.
 
-In some scenarios, downtime is simply not acceptable, and for those scenario an High Availability cluster can be an improvement. However it is important to note that even in that case a power cut in the data center, a network issue, or more catastrophic (like a fire) events can prevent operation. Therefore achiving a 100% reliable solution is never possible.
+In some scenarios, downtime and or data lost is simply not acceptable. For those scenario an High Availability cluster can be an improvement. However it is important to note that even in that case a power cut in the data centre, a network issue, or more catastrophic (like a fire) events can prevent operation. Therefore archiving a 100% reliable solution is never possible.
 
 Upgrade of the software will be done one node at a time, ensuring that even during the upgrade process the system will continue to work.
 
@@ -15,5 +15,5 @@ The High Availability cluster will require at least 3 nodes, on which the softwa
 - NGinx: https://j3ffyang.medium.com/nginx-high-availability-and-load-balancing-with-keepalived-521d44798bff
 
 # Using containers
-We can also use existing infrastructure if a containarisation is available, leaving the responsability of the switch of the active node to the customer solution.
-<!-- {"keywords": ["cluster","availability","ha"], "category": "technical" } -->
+We can also use existing infrastructure if a containerisation is available, leaving the responsibility of the switch of the active node to the customer solution.
+<!-- {"keywords": ["cluster", "availability", "ha"], "category": "technical" } -->
