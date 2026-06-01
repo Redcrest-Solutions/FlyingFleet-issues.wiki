@@ -14,3 +14,5 @@ While GPS and FLARM trackers are excellent for navigation and situational awaren
 * Smartphones, tablets and consumer-grade trackers operate on power-saving cycles and low sampling rates and suffer from signal shielding inside aluminum or carbon cockpits. This regularly causes time discrepancies of up to a minute or more during takeoffs and landings.
 
 To ensure legally compliant, audit-proof, and accurate data for airfields and pilots, Flying Fleet does not rely on automated GPS or FLARM tracking times. This guarantees that our data perfectly matches the actual aircraft log.
+
+<!-- {"keywords": ["gps","flarm","log","track","flight time"], "category": "flight logging" } -->
