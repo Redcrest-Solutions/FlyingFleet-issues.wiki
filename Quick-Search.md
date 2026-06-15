@@ -7,6 +7,9 @@ The order of precedence of the operators are correctly handled (+-*/%) the last 
 On top of the normal operators, the following functions are supported:
 sin, cos, tan, abs, floor, ceil, round, sqrt, min, max, PI
 
+## Time calculator
+By writing down a time with the format HH:MM, time calculation will be performed. For example ```1:30+40``` will return ```2:10```
+
 ## Supported conversions
 Most of the following conversions do work in both directions. To convert a value type something like ```100ft in m```.
 | From | To | Description |
