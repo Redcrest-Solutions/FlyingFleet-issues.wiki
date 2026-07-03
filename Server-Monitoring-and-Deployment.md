@@ -5,3 +5,4 @@ To ensure all the servers are optimally running, and to ensure a smooth deployme
 A panel allows us to have a quick overview of each individual server, and quickly react in case of the services not answering, high CPU load, memory exhaustion or disks issues.
 
 The same tool allows us to distribute the latest version to all the instances and ensure that after deployment the instances properly restarted.
+<!-- {"keywords": ["security","monitoring","deployment"], "category": "technical" } -->
