@@ -1,8 +1,8 @@
 # Setting Up Account Plans
 Flying Fleet comes pre-configured with the standard Swiss Account Plan. You can select your preferred language during setup.
 
-## Setting Up Your Own Chart of Accounts
-Before you begin, ensure your custom chart of accounts is formatted correctly for Flying Fleet. More details follow.
+## Setting Up Your Own Account Plan
+Before you begin, ensure your custom account plan is formatted correctly for Flying Fleet. More details follow.
 
 * Option 1
 Go to Setup > Account Plans > Remove all.
@@ -14,3 +14,5 @@ Go to Setup > Account Plans > Remove all.
 Go to Repair Account Plans > Account Plan Excel File > select Accounts Language "German" > click Import.
 
 Note: Option 2 imports the entire Excel file directly into the system.
+
+You are free to add, modify and delete each account individually later on. 
