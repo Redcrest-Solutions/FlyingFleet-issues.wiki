@@ -2,10 +2,8 @@ Please ensure you followed our setup:
 
 - [Flying Fleet Setup](https://github.com/Redcrest-Solutions/FlyingFleet-issues/blob/main/flying_fleet_setup.pdf)
 
-## VAT Accounts
-The software supports multiple companies within the same setup. To handle this, the first step is to setup the company in the VAT Account page.
-
-For each company a VAT account is required.
+## Organizations
+The software supports multiple companies within the same setup. To handle this, the first step is to setup the company in the organizations page.
 
 ## Account Plans
 To be able to correctly pass the information to the accounting software the system must have a correct Account Plan. The default "transfer" account is registered on the VAT Account. Therefore once the account plan is setup remember to register the main debtor account.
