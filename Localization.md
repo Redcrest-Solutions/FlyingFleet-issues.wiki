@@ -2,4 +2,6 @@ Nearly all the texts can be modified by a super admin via the System => Localiza
 
 This localization tool allows to fix typos (before the developers do it officially), change the words used (in some airports other wordings are used) or simply add a custom info to a text.
 
+As with many data, the localization file can be exported as an XLSX file via Admin => Exports => Localization.
+
 <!-- {"keywords": ["localization","language"], "category": "setup" } -->
