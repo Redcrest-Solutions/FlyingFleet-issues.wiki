@@ -1,28 +1,35 @@
-# Configuring sightseeing flight vouchers
+# How it works - the voucher concept
 
-## How it works
-
-For customers
+## For Customers
 Customers learn about your sightseeing voucher options via your website. Your website links to your Flying Fleet instance. Customers have to "identify" by entering their email address, which is verified by a unique validation code. This ensures that customers have access to their purchased vouchers later on.
 
 After purchasing one or several vouchers, the customer can book a flight slot matching the criteria of the purchased voucher via the slot availability calendar. Depending on the kind of voucher, only matching flight type slots can be booked (max. no. of passengers, flight instructor required, special type of aircraft, etc.).
 
 The system will also detect how many seats a voucher comprises and match it with the number of available seats.
 
+## For Sightseeing Flight Pilots
+The pilot sets aircraft reservations in the slot availability calendar, according to the kind of planned activity.
+
+## For Admins
+Admins have control over the status of each voucher and, of course, over planned slots and flights.
+
+
+# Configuration fo the voucher system
+
 ## Admin settings
 
 ### Prerequisites
 * Setup => Aircraft
-Select your aircraft for sightseeing flights, enter max. number of seats available for PAX
+Select your aircraft for sightseeing flights, enter max. number of seats available for passengers. This will limit the availability of seats and avoids over-bookings.
 
 * Setup => Article
-Create specific article for each individual sightseeing flight, set price excl. VAT, set required aircraft category
+Create specific articles for each individual type of sightseeing flight, set individual price excl. VAT for this specific article, set required aircraft category or aircraft type if required.
 
 * Setup => Reservation Type
-Create category of reservation type for calendar for a specific set of flights
+Create category of reservation type for the slot availability calendar for a specific set of flights, i.e. sightseeing flights, special aircraft flights, discovery flights requiring an instructor, etc., and set the matching flight activity type. This is required so Flying Fleet handles the flight according to the correct logic.
 
 ### Basic setup
-*Setup => Voucher Shop => Create new voucher article
+* Setup => Voucher Shop => Create new voucher article
 Name - name of particular voucher
 Article - assign matching preconfigured article
 Reservation Type - assign matching voucher type for specific category of current voucher
