@@ -14,7 +14,7 @@ The pilot sets aircraft reservations in the slot availability calendar, accordin
 Admins have control over the status of each voucher and, of course, over planned slots and flights.
 
 
-# Configuration fo the voucher system
+# Configuration of the voucher system
 
 ## Admin settings
 
@@ -29,12 +29,17 @@ Create specific articles for each individual type of sightseeing flight, set ind
 Create category of reservation type for the slot availability calendar for a specific set of flights, i.e. sightseeing flights, special aircraft flights, discovery flights requiring an instructor, etc., and set the matching flight activity type. This is required so Flying Fleet handles the flight according to the correct logic.
 
 ### Basic setup
+Here you create and configure the vouchers you intend to sell.
+ 
 * Setup => Voucher Shop => Create new voucher article
-Name - name of particular voucher
-Article - assign matching preconfigured article
-Reservation Type - assign matching voucher type for specific category of current voucher
-Set number of PAX included in this voucher
+- Name - name of particular voucher as it will be presented to the customer
+- Article - assign matching preconfigured individual article
+- Voucher template - enter URL of the individual graphic voucher template (SVG - file) the customer can print. See below on how to create SVG - files.
+- Reservation Type - assign matching voucher type for specific category of current voucher
+- Set number of passengers included in this voucher
 
 ### Advanced options
+* You may set and edit the text of confirmation messages the customer receives by the system.
 
-## How the customers sees vouchers
+## Editing your graphic voucher layout
+* When you edit an SVG voucher template, you are modifying an XML-based code file that acts as a blueprint for your shop's vouchers. Because it's code, text elements (such as {{voucher ID}} placeholder for each voucher's unique ID) can be dynamically updated by Flying Fleet before being released to the customer. You may use software like Inkscape, Illustrator, Figma, Canva etc.
