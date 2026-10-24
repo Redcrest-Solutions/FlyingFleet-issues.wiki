@@ -43,3 +43,5 @@ Here you create and configure the vouchers you intend to sell.
 
 ## Editing your graphic voucher layout
 * When you edit an SVG voucher template, you are modifying an XML-based code file that acts as a blueprint for your shop's vouchers. Because it's code, text elements (such as {{voucher ID}} placeholder for each voucher's unique ID) can be dynamically updated by Flying Fleet before being released to the customer. You may use software like Inkscape, Illustrator, Figma, Canva etc.
+
+<!-- {"keywords": ["voucher","sightseeing","coupon","scenic","slots","booking"], "category": "finances" } -->
