@@ -8,15 +8,15 @@ But wait: Business data is inherently sensitive, but above all, it also contains
 
 ### 1. Problematic Data Transfer Abroad, especially to the US
 
-Many modern AI services rely on cloud infrastructures from US-based providers. If personal data is transferred to third countries without an adequate level of protection, strict requirements apply. In particular, certain sensitive data may not be transferred without the unrestricted consent of the data subjects.
+Most modern AI services rely on cloud infrastructures from US-based providers. If personal data is transferred to third countries without an adequate level of protection, strict requirements apply. In particular, certain sensitive data may not be transferred without the unrestricted consent of the persons.
 
-### 2. Violation of Purpose Limitation and Data Minimization
+### 2. Misuse of Data Beyond Its Original Purpose
 
-AI models (especially LLMs) require vast amounts of data for training and operation. When B2B software processes sensitive business or customer data, there is a risk that this data will be used contrary to the original purpose of collection, for instance, to further develop the software vendor’s AI model.
+Data usage has to be limited to a specific purpose. Furthermore, just the data absolutely required to perform the task is permitted to be used. AI models (especially LLMs) require vast amounts of data for training and operation. When B2B software processes sensitive business or customer data, there is a risk that this data and even more data than required will be used contrary to the original purpose of collection, for instance, to further develop the software vendor’s AI model.
 
-### 3. Data Processing Agreements and Sub-processors
+### 3. Lack of Control Over Who Else Touches Your Data
 
-B2B software vendors often rely on third-party providers for their AI components, as mentioned above. Customers must thoroughly verify whether this is legally compliant and which sub-processors have access to the data.
+B2B software vendors often rely on third-party providers for their AI components, as mentioned above. Customers must thoroughly verify whether this is legally compliant and who else (which third-party-companies) have access to the data.
 
 ## The Redcrest - approach
 
