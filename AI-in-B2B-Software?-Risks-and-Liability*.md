@@ -29,3 +29,5 @@ Does this mean you have to forgo convenient evaluations and queries? Not at all.
 [Click here to learn more about our Data Explorer](https://github.com/Redcrest-Solutions/FlyingFleet-issues/wiki/Data-Explorer).
 
 ***This explicitly does not constitute legal advice.**
+
+<!-- {"keywords": ["query","database","advanced,"AI","data protection","DSG","GDPR","liability","chatbot"], "category": "technical","legal" } -->
