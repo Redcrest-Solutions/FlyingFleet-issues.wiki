@@ -30,4 +30,4 @@ Does this mean you have to forgo convenient evaluations and queries? Not at all.
 
 ***This explicitly does not constitute legal advice.**
 
-<!-- {"keywords": ["query","database","advanced,"AI","data protection","DSG","GDPR","liability","chatbot"], "category": "technical","legal" } -->
+<!-- {"keywords": ["query","database","advanced,"AI","data protection","DSG","GDPR","liability","chatbot"], "category": "technical"} -->
