@@ -11,7 +11,7 @@ kanban
   To Do
     [Pilot Logbook]
     [Stripe Integration]
-    [AFDN Link]
+    [AFTN Link]
     [Improved Dynamics Integration]
   Investigating
     [DATEV Integration]
