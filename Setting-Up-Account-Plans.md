@@ -16,3 +16,5 @@ Go to Repair Account Plans > Account Plan Excel File > select Accounts Language 
 Note: Option 2 imports the entire Excel file directly into the system.
 
 You are free to add, modify and delete each account individually later on. 
+
+<!-- {"keywords": ["accounts"], "category": "setup" } -->
