@@ -45,6 +45,7 @@ Flying Fleet marks bills as paid if the member has enough credits, in that case 
 | Article| Receiving Account |  Main Debtor / Member |
 | VAT | Receiving Account | Article VAT Account |
 | Rounding | Receiving Account | Rounding Account |
+| Via Credits | Member | Receiving Account |
 
 # Add Credits Manually
 
