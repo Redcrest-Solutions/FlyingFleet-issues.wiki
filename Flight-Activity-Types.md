@@ -12,4 +12,13 @@ Check the following
 - A "Role" prevents this activity type to be displayed
 - If the currently used "Aircraft Type" is used on another flight activity type, then only those flight activity types with the current aircraft type will be displayed.
 
+## Linked articles
+You may Link (assign) any desired predefined article to the Flight Activity Type you are currently creating or editing. Select the article you like to add via dropdown and click "Add".
+
+**Note 1: You may override the account plan currently assigned to this article as well as its VAT type.**
+
+**Note 2: If you haven't setup an account plan to a specific article yet, you may do this here. It is not possible to add an article with a missing account plan. Flying Fleet will display a warning.**
+
+**Note 3: It's best practice to completely preconfigure any article in "Setup" => "Articles" first, including Account Plan and VAT Type. This ensures that you can only select properly configured articles.*** 
+
 <!-- {"keywords": ["activity","type","billing"], "category": "finances" } -->
