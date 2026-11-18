@@ -15,10 +15,13 @@ Check the following
 ## Linked articles
 You may Link (assign) any desired predefined article to the Flight Activity Type you are currently creating or editing. Select the article you like to add via dropdown and click "Add".
 
-**Note 1: You may override the account plan currently assigned to this article as well as its VAT type.**
+* Note 1: You may override the account plan currently assigned to this article as well as its VAT type.
+* Note 2: If you haven't setup an account plan to a specific article yet, you may do this here. It is not possible to add an article with a missing account plan. Flying Fleet will display a warning.
+* Note 3: It's best practice to completely preconfigure any article in "Setup" => "Articles" first, including Account Plan and VAT Type. This ensures that you can only select properly configured articles.
 
-**Note 2: If you haven't setup an account plan to a specific article yet, you may do this here. It is not possible to add an article with a missing account plan. Flying Fleet will display a warning.**
+## Behaviour of Linked articles
+Whenever you change article properties like its name or re-assign account plans or VAT Type, the article remains completely operational throughout all Flying Fleet operations.
 
-**Note 3: It's best practice to completely preconfigure any article in "Setup" => "Articles" first, including Account Plan and VAT Type. This ensures that you can only select properly configured articles.*** 
+**Exception**: Once an article is linked to a Flight Activity Type, this linked article's attributes "Account plan" and "VAT Type" will not be updated by changes you set in "Setup" => "Articles". If you notice that those changes show no effect, e.g. while testing in "Finance" => "Simulate Movements", remove the article from the linked articles list and re-assign it. 
 
 <!-- {"keywords": ["activity","type","billing"], "category": "finances" } -->
