@@ -24,6 +24,6 @@ The import shall first be performed on the test system, and after careful review
 - Times are effective flight time as it's an aircraft log not a pilot log
 
 ## Additional setup areas
-In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the appropriate import button.
+In many additional setup areas it's possible to import directly data from a spreadsheet into Flying Fleet using the "Setup" / "Bulk Operations" page. The same page allows a full dump of the table in Excel format.
 
 <!-- {"keywords": ["import","excel"], "category": "setup" } -->
